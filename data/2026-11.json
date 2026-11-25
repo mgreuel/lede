@@ -47948,7 +47948,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -47979,7 +47979,7 @@
     "summary": "A quantization compiler that delivers 12× lower KL than Q4_K_M at the same file size - ShinMegamiBoson/lookatmyquant",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48009,7 +48009,7 @@
     "summary": "Lean verification of the Riemann Hypothesis Joint statement by the Lean and Mathlib communities, endorsed by the Lean FRO and the Mathlib Initiative. On November 20, 2026, Levent Alpöge released a pro",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48037,7 +48037,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48068,7 +48068,7 @@
     "summary": "Upload at 2.4 Gbps, download at 600 Mbps, same cable and same adapter. Here's how I tracked it down to my Studio Display XDR, a tiny buffer, and a USB burst size of four packets.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48099,7 +48099,7 @@
     "summary": "GPGME 2.3.1 fixes a critical double-free vulnerability triggered by a crafted\n OpenPGP user ID, potentially enabling data exfiltration or remote code execution. The announcement\nurges users of GPGME, Gpg4win, mail clients, XMPP clients, Samba, and other affected software to\nupdate immediately.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48128,7 +48128,7 @@
     "summary": "This Privacy Notice describes how we collect and use your personal information, what we do with the information collected, and how you can exercise your privacy rights.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48161,7 +48161,7 @@
     "summary": "The author reacts to an announcement claiming Claude helped prove the\nRiemann Hypothesis, contrasting it with human achievement and scientific ambition. They argue that\ncelebrating AI as the central actor risks surrendering human agency and aspiration.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48190,7 +48190,7 @@
     "summary": "A fan-run archive of Nine Inch Nails concerts, setlists, recordings, posters and photos from 1988 to today.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48220,7 +48220,7 @@
     "summary": "Cancer undetectable for one in 12 patients in daraxonrasib trial, while nearly all participants’ tumours stopped growing",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48253,7 +48253,7 @@
     "summary": "I talk about DreamCoder, a frontier coding harness and IDE I have been working on for quite a long time. I also talk about the history of AI, LISP and Emacs, and how it all fits together.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48284,7 +48284,7 @@
     "summary": "It's not just a CSS framework — it's a load-bearing accelerant to make anything look like it was made by an LLM.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48314,7 +48314,7 @@
     "summary": "The Nasdaq lost trillions in value, with the AI startup’s IPO failing to buoy it as investors question huge sums being poured into AI buildout",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48344,7 +48344,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48366,24 +48366,21 @@
       }
     ],
     "state": "scored",
-    "score": 6,
+    "score": 4,
     "tags": [
       "LLMs"
     ],
     "reason": "A practical local-LLM setup may interest developers using AI\ntools, though it is a beginner guide rather than focused on coding workflows.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "We have AI at home! Set up your own free personal ChatGPT on your PC with Unsloth and Inkling or Qwen. It's private, and the whole house can use it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 745,
-        "comments": 299
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://oreilly.com/radar/what-happened-to-silicon-valley",
@@ -48409,14 +48406,11 @@
     "summary": "This lecture traces Silicon Valley’s move from customer-centered innovation to extraction driven by shareholder capitalism, monopoly ambitions, and hype. It links that evolution to the current AI boom and its economic stakes. The argument turns on mechanism design: technology’s value depends on the rules, incentives, and interfaces around it. The proposed direction favors openness, portability, interoperability, and a circulatory economy of value.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 802,
-        "comments": 448
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
@@ -48444,14 +48438,11 @@
     "summary": "From Roseate Spoonbills in the Grassrivers to gulls over Vice Beach, here's what it takes to find Leonida’s birds, how the spotting mechanics work, and what Rockstar’s artists got right.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 630,
-        "comments": 366
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://openai.com/index/perplexity-and-intelligence",
@@ -48468,25 +48459,22 @@
       }
     ],
     "state": "scored",
-    "score": 7,
+    "score": 5,
     "tags": [
       "Evals",
       "LLMs"
     ],
     "reason": "It introduces perplexity as an AI-model evaluation\nmeasure, potentially useful for developers building a shared approach to assessing emerging\ncapabilities.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 698,
-        "comments": 442
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://osw-alliance.net/en",
@@ -48514,7 +48502,7 @@
     "summary": "The Open Social Web Alliance proposes an interoperable,\ndecentralised alternative to dominant social platforms, using ActivityPub, AT Protocol and Matrix.\nIt outlines a roadmap involving shared infrastructure, governance, funding, public-sector support\nand broader adoption across Europe.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48543,7 +48531,7 @@
     "summary": "A browser game where an AI manager thinks you are its subagent. Play at worker755.com - gulivan/worker755",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48573,7 +48561,7 @@
     "summary": "A case study of Anthropic’s total power use and emissions. We find the company could emit 32 million metric tons of carbon dioxide in 2028.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48603,7 +48591,7 @@
     "summary": "Japan’s automakers will work together to lower production costs as they band together to compete against China’s growing automotive sector.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48636,7 +48624,7 @@
     "summary": "OpenRouter off-boarded three providers, removed 125 endpoints from Zero Data Retention eligibility, and notified potentially affected customers after canary token research on inference providers.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48665,7 +48653,7 @@
     "summary": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 - ItsNotRexed/Leonida",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48694,7 +48682,7 @@
     "summary": "Schmier eine Scheibe Brot, leg was drauf und mach ein Foto. Es bekommt eine Nummer und einen Link.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48727,7 +48715,7 @@
     "summary": "The article surveys the Rust GUI\necosystem, comparing native, immediate-mode, retained-mode, mobile, accessibility, text layout, and\ncompositor approaches. It argues for modular UI architecture, better specifications, and selective\nadaptation of web standards to support efficient AI-assisted development.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48758,7 +48746,7 @@
     "summary": "The article argues that learning Clojure broadens programming\nthinking through Lisp syntax, macros, functional data processing, persistent data structures,\nconcurrency, protocols, and REPL development. It recommends Clojure as a pragmatic\nproduction-capable language whose ideas can improve work in other languages.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48790,7 +48778,7 @@
     "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48824,7 +48812,7 @@
     "summary": "Secret scanning now reduces false-positive detections for Slack secrets. False positives reduced The following detector improvements reduce false-positive matches for supported secrets. Provider Secret type Improvement Slack slack_incoming_webhook_url Exclude URLs… The post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48858,7 +48846,7 @@
     "summary": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the… The post Code coverage uploads now flag invalid report formats appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48913,7 +48901,7 @@
     "summary": "Claude Code v2.1.331 adds Code Mode support across several platforms,\nricher diagnostics and tracing, plugin dependency controls, and voice-dictation improvements. It\nalso fixes numerous reliability, permissions, session, UI, Windows, sandboxing, MCP, and VS Code\nissues.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48947,7 +48935,7 @@
     "summary": "OpenCode v2.4.1 fixes macOS 12 message persistence, compaction, caching, unread\nside-panel indicators, focus behavior, and provider model visibility. It also adds model\nservice-tier controls across the TUI and desktop, automation APIs for extensions, and compatibility\nimprovements for OpenTUI plugins.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -48983,7 +48971,7 @@
     "summary": "OpenCode v2.4.0 introduces a built-in desktop\nbrowser, scheduled and event-driven automations, video generation, MCP event support, refreshed TUI\ndesigns, and Windows status indicators. It also improves plugins, provider handling, storage,\nperformance, authentication, and numerous reliability and compatibility issues.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49002,6 +48990,12 @@
       {
         "feed_id": "https://devblogs.microsoft.com/dotnet/feed/",
         "seen_at": "2026-11-24T03:41:07Z"
+      },
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Top Links"
       }
     ],
     "state": "scored",
@@ -49017,11 +49011,11 @@
     "summary": "Install Llama on Windows from Hugging Face and the llama.cpp team, download an open model, and call it from a .NET 11 C# file-based app. The post Run local models in your .NET apps with Llama on Windows appeared first on .NET Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://blog.ploeh.dk/2026/11/23/quickcheck-property-monotonicity-in-items",
@@ -49055,7 +49049,7 @@
     "summary": "The\narticle develops a QuickCheck property asserting that removing an item from an affordable bill\ncannot make it unaffordable. It explains arbitrary budget generation, shrinking, monotonicity, and\nwhy the property ultimately proves redundant for the current implementation.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49088,7 +49082,7 @@
     "summary": "Ladybird has released its first installable alpha browser for macOS and Linux,\nwith promising performance but significant compatibility and security caveats. The article also\ndescribes how coding agents helped the project make rapid Rust, JavaScript, WebAssembly, and\nweb-platform-test progress.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49107,6 +49101,12 @@
       {
         "feed_id": "https://devblogs.microsoft.com/devops/feed/",
         "seen_at": "2026-11-24T03:41:07Z"
+      },
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
       }
     ],
     "state": "scored",
@@ -49124,11 +49124,11 @@
     "summary": "Today, we’re announcing the public preview of Agentic Autofix for GitHub Advanced Security for Azure DevOps. Thank you to everyone who participated in our June private preview and our October limited preview. Your feedback helped us expand alert coverage, improve failure handling, and prepare the experience for broader rollout. With Agentic Autofix, cut time to […] The post Agentic Autofix for GitHub Advanced Security for Azure DevOps is in public preview appeared first on Azure DevOps Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos",
@@ -49143,6 +49143,12 @@
       {
         "feed_id": "https://devblogs.microsoft.com/devops/feed/",
         "seen_at": "2026-11-24T03:41:07Z"
+      },
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
       }
     ],
     "state": "scored",
@@ -49157,11 +49163,11 @@
     "summary": "Git works well for most development workflows. But a change that seems harmless can make a repository harder to work with. Here are a few examples of how that can happen. Committing binaries directly to your repository Binaries are more likely than source code files to differ a lot between versions, so delta compression is […] The post New guidance to optimize Git performance in Azure Repos appeared first on Azure DevOps Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://bradygaster.com/writing/squad-2-0",
@@ -49191,7 +49197,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49247,7 +49253,7 @@
     "summary": "Managed Compute serves open models on dedicated GPUs in Microsoft Foundry, with Global and US or EU Data Zone deployments.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49280,7 +49286,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49314,7 +49320,7 @@
     "summary": "Learn how to persist React state with localStorage and IndexedDB, synchronize browser tabs, and test storage with TypeScript, Dexie, and Vitest.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49348,7 +49354,7 @@
     "summary": "Credentials covered Subscription keys Named values that contain secrets Backend credentials (headers, query parameters, client certificates) OAuth 2.0 and...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49382,7 +49388,7 @@
     "summary": "Looking for a JavaScript solution to work with Excel files? Explore the new Syncfusion JavaScript Excel Library to create, read, edit, and format Excel workbooks in JavaScript and Node.js applications without requiring Microsoft Excel.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49416,7 +49422,7 @@
     "summary": "A new HttpClient and handler per request wastes connections, and a static client with defaults can keep stale DNS. Reuse handlers, set lifetimes.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49451,7 +49457,7 @@
     "summary": "Pulumi Cloud adds built-in roles, sharing of a single stack, service principals for automation, and a restricted mode that new organizations start in.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49481,7 +49487,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49516,7 +49522,7 @@
     "summary": "DuckDB.NET 1.5.6.1 reads HUGEINT columns 6.6 times faster and UUIDs 3.3 times faster with Int128 instead of BigInteger. Part 3: HUGEINT, UUID and DECIMAL.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49553,7 +49559,7 @@
     "summary": "A dump shows a wrong value, not who wrote it. Give an AI agent a live WinDbg session through a small MCP server, and let it set breakpoints and watch memory.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49587,7 +49593,7 @@
     "summary": "Adopting .NET 11 Without Surprises: A Practical Upgrade Blueprint A new .NET release is rarely just a new target framework moniker.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49621,7 +49627,7 @@
     "summary": "A roundup of community-led .NET Foundation projects spotted at .NET Conf 2026, with takeaways from the talks I've watched on demand",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49656,7 +49662,7 @@
     "summary": "Discover how counting rows with Entity Framework Core compares to ADO.NET in execution speed and memory use, enhancing your database query efficiency.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49692,7 +49698,7 @@
     "summary": "Typemock Isolator 9.5.3 brings MCP integration, AI-assisted unit testing, smarter Test Review, and .NET 11 support.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49727,7 +49733,7 @@
     "summary": "How to write to a file in C# with File.WriteAllText, WriteAllLines, WriteAllBytes, AppendAllText, async methods, and StreamWriter, with tested examples.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49763,7 +49769,7 @@
     "summary": "dumpheap -stat says what is on the heap, gcroot says who keeps it alive, and two gcdumps say whether it is growing. Why one dump can never prove a leak, and why the allocation rate is not the signal.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49796,7 +49802,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49830,7 +49836,7 @@
     "summary": "Choosing an AI model is not just a leaderboard exercise. Building software, deciding whether an action is permitted, and editing a product image are...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49865,7 +49871,7 @@
     "summary": "Learn what LLM evals are, why trying a few prompts by hand stops working, the three kinds of checks, offline vs. online evals, and how it all fits into one loop.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49899,7 +49905,7 @@
     "summary": "2026.11.7 Highlights Conversation recovery: Recover interrupted replies and child results across Gateway restarts without losing pending work. (#198905, #201544, #200924, #200967) Authored by @ste...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49934,7 +49940,7 @@
     "summary": "We audited DeepSWE and Terminal-Bench 4.0, flagged 22 flawed tasks, and worked collaboratively to help improve the benchmarks.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49965,7 +49971,7 @@
     "summary": "Craft Anything: understand how any software works, and craft your own. - storytold/craft-anything",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -49998,7 +50004,7 @@
     "summary": "OpenAI’s GPT-6.2 Sol and GPT-6.2 Astra are rolling out in Microsoft\nCopilot products. Sol has broader availability, while Astra targets Copilot Cowork, Studio, and\nselected frontier users, with Work IQ grounding responses in permitted business data.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50034,7 +50040,7 @@
     "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50069,7 +50075,7 @@
     "summary": "AI agents that open debbie.codes in a browser can now use tools on the page to find my videos, posts, podcasts and courses, instead of reading whole pages and guessing.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50104,7 +50110,7 @@
     "summary": "A feature request that touches one repository is a coding task. A feature request that crosses a frontend, an API, a shared package, infrastructure, and…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50139,7 +50145,7 @@
     "summary": "Agentic security firm Apiiro found that Claude Code has been exposing secrets in public repositories due to how it stores them in local file on developers' machines to implement \"Don't Ask Again\". The company identified 1,122 secrets in claude/settings.local.json files and another 1,160 in git history, in the shared settings.json, and in agent chat transcripts stored in repos.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50175,7 +50181,7 @@
     "summary": "Find exploitable security vulnerabilities in a codebase, including apps built on LLMs, agents, RAG, MCP servers and agent skills, and report each with its",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50209,7 +50215,7 @@
     "summary": "AI has changed Agile forever. We used sprints because they were faster than waterfall. Now that an AI coding agent can implement an entire application in hours, the reason for Agile is gone. Watch the",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50241,7 +50247,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50275,7 +50281,7 @@
     "summary": "The five questions teams ask most when they run hosted agents in their own virtual network: which subnet is the agent subnet, why listing agents times out, why a TLS-inspecting firewall still breaks after you add your CA, how peered VNets and DNS fit, and why a subnet stays in use after you delete an account.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50306,7 +50312,7 @@
     "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that closely predict brain activity may rely on internal processes the brain doesn&apos;t use, raising important questions about their reliability in neuroscience research.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50342,7 +50348,7 @@
     "summary": "An application with no cache that leaks anyway. Reading a gcroot chain that goes through a delegate invocation list or a timer queue, and keeping the output small enough to be useful.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50368,7 +50374,7 @@
     "score": null,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50400,7 +50406,7 @@
     "summary": "Trump proposed\nimposing a large tax on companies that build AI data centers outside the United States. The article\nsays the proposal lacks details and comes amid growing domestic opposition and restrictions on\ndata-center construction.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50435,7 +50441,7 @@
     "summary": "Anthropic mathematician Levent Alpöge says Claude helped produce a\nLean-formalized proof of the Riemann hypothesis. The claim remains independently unverified and does\n not yet qualify for the Millennium Prize, amid broader debate about AI-generated mathematical\ndiscoveries.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50470,7 +50476,7 @@
     "summary": "Replit's Nik Biridzhyan explains why AI agent collaboration isn't primarily a technical challenge and what developers need to succeed.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50506,7 +50512,7 @@
     "summary": "Technical debt used to grow at human speed. AI removed that limit. The early warning signs, and what leaders should do before the bill comes due.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50537,7 +50543,7 @@
     "summary": "The\n article explains how the experimental Consent About AI implementation guide models patient\npermissions using FHIR Consent. It covers purpose-based and model-specific rules, enforceable limits\n such as de-identification, and access-control responsibilities.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50568,7 +50574,7 @@
     "summary": "Autopilot in Microsoft Copilot, a persistent, proactive and personal agent that runs in the cloud, keeps working after you power off your laptop. Describe...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50598,7 +50604,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50632,7 +50638,7 @@
     "summary": "Signal will now restrict screenshots on mobile devices, and says AI agents are ‘hostile to privacy.’",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50667,7 +50673,7 @@
     "summary": "Claude now embeds a machine-readable signal in much of its generated text, but most people can’t test for it. Andrew Stellman explains the probability-based mechanics behind text watermarking, including the green list method and SynthID-Text. A hands-on HTML toy makes the detection logic tangible. The article also clarifies why labs keep detectors and their keys tightly controlled.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50698,7 +50704,7 @@
     "summary": "The\n lab teaches participants to build Foundry IQ knowledge bases using Azure AI Search, knowledge\ngraphs, ontologies, topic routing, citations, and agentic retrieval. It provides setup instructions,\n notebooks, Azure deployment steps, and links to further Microsoft learning resources.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50732,7 +50738,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50770,7 +50776,7 @@
     "summary": "The article describes training LoRA\nadapters for Qwen3.8-27B inside Pi, OpenCode, and Hermes Agent using reinforcement learning. It\nreports improved benchmark performance and lower token usage, explains task generation and\nvalidation, and shares reusable datasets, training infrastructure, and artifacts.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50805,7 +50811,7 @@
     "summary": "Today, we're building a Go webhook receiver with Air in GoLand: running tasks in parallel, checking with IDE tools, and profiling with a new skill.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50840,7 +50846,7 @@
     "summary": "More API providers are publishing agent skills. Packaged instructions that tell an agent how to actually get something done with an API, rather than leaving ...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50873,7 +50879,7 @@
     "summary": "LLM inference economics depends on caching model inputs, to prevent the entire conversation history being recomputed on each message. Should we cache model…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50907,7 +50913,7 @@
     "summary": "The last thing you should ever read—and the last thing I may ever write—about the craft of coding.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50939,7 +50945,7 @@
     "summary": "Back in January of last year I was seated in one of my favorite little pubs (Off the Wall) listening to a Delta Blues singer go deep on Robert Johnson. His slide technique was transcendent, and his…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50970,7 +50976,7 @@
     "summary": "Slashdot has been covering the Riemann Hypothesis for years. 2000: Prove The Riemann Hypothesis And Make.Money.Fast 2002: More on Riemann Hypothesis 2008: Claimed Proof of Riemann Hypothesis 2008: Prominent Mathematicians Rebuke Recent Riemann Hypothesis Proof Add a new headline to the list....",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -50997,7 +51003,7 @@
     "score": null,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51030,7 +51036,7 @@
     "summary": "This is not a vulnerability in TeamCity itself. The article covers recommended actions after Java4Shell (CVE-2026-114938) was disclosed.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51063,7 +51069,7 @@
     "summary": "Looking for GitHub Actions alternatives? Data from 838 organizations shows which tools teams actually use – from faster runners to a second CI or a full switch.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51097,7 +51103,7 @@
     "summary": "Email attachments are base64. So are cryptographic PEM certificates. In both cases the text is broken into lines, 76 characters for email and 64 for PEM. Skipping line endings sounds trivial. Yet many fast decoders only work on uninterrupted base64. As soon as they meet a line break, they fall back to a slow path. … Continue reading Decoding base64 email attachments: a speed ranking of programming languages",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51130,7 +51136,7 @@
     "summary": "When you’re working in an unclear situation — you have no clear guidance, or you don’t know what will help — the best course of action is often just to flail…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51165,7 +51171,7 @@
     "summary": "For firms that build software for clients: one stack for every client, an AI assistant that writes a route that compiles, a process diagram the client's analyst can read, and a licence with no line in the estimate.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51197,7 +51203,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51230,7 +51236,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51264,7 +51270,7 @@
     "summary": "The PostgreSQL Global Development Group released PostgreSQL 19, introducing changes to database maintenance, query planning, replication, and application development. The release focuses on reducing administrative overhead and improving performance, with new tools for reorganizing tables without downtime and controlling query plans.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51301,7 +51307,7 @@
     "summary": "AI tested it on ten rows and declared the query instant. Small data agrees with everybody. What changes at forty million rows.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51335,7 +51341,7 @@
     "summary": "Azure HorizonDB vs PostgreSQL: Compare performance, architecture, scaling, AI vector search, pricing considerations, and when migrating makes sense.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51371,7 +51377,7 @@
     "summary": "This unofficial Better Auth Nuxt demo should allow you to integrate your preferred database. It uses Tailwind 4, Nuxt 4, latest shadcn-vue and SQLite for login.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51406,7 +51412,7 @@
     "summary": "Learn how to validate latitude and longitude in SQL Server, reject bad rows with reasons, build geography points safely and run a 10 km distance query.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51440,7 +51446,7 @@
     "summary": "Quick answer Azure SQL Database can split text into fixed-size chunks using AI_GENERATE_CHUNKS, with the OVERLAP percentage controlling repeated text",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51474,7 +51480,7 @@
     "summary": "Get signed Windows MSI installers for PowerShell 7.7 and 7.6 LTS. Devolutions PowerShell is free and open source now that Microsoft has dropped the MSI.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51506,7 +51512,7 @@
     "summary": "Measure every video in a folder with FFmpeg's loudnorm filter, normalize the files that miss the target in a two-pass run with ForEach-Object -Parallel, and check what was written.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51538,7 +51544,7 @@
     "summary": "Discover the six defining characteristics of strong female protagonists and learn what makes readers care and follow their stories.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51568,7 +51574,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51602,7 +51608,7 @@
     "summary": "Microsoft is reportedly replacing To Do, prompting the author to build a web tool\nthat exports completed or incomplete tasks. The tool supports JSON and HTML exports after Microsoft\nauthentication, with source code publicly available.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51634,7 +51640,7 @@
     "summary": "Microsoft will retire its To Do app on June 30, 2027, moving work and school users to Planner and leaving personal-account users to pick another app. Users vented on X and LinkedIn as rival apps including Todoist, TickTick and Superlist pitched themselves as replacements.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51666,7 +51672,7 @@
     "summary": "The author describes a Windows\napp that automatically removes pauses, clicks, mouth noises and other unwanted audio from Camtasia\nprojects. It reviews edits, preserves originals, and reportedly saves about six hours per course.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51697,7 +51703,7 @@
     "summary": "AI file organizer and search for Mac. See every move first, find any file by a word inside, even scans.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51731,7 +51737,7 @@
     "summary": "The article reports\nhacks affecting the FBI and USDA, including systems containing law-enforcement and payment\ninformation. It also mentions recent breaches at other agencies, infrastructure outages, and\nleadership changes in federal cybersecurity.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51764,7 +51770,7 @@
     "summary": "An anonymous reader quotes a report from Ars Technica: TP-Link, which may be the top provider of wireless routers for US homes and small businesses, isn't allowed to sell its latest Wi-Fi routers in the US. The Trump administration imposed a sweeping ban on foreign-made consumer routers in March 202...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51796,7 +51802,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51831,7 +51837,7 @@
     "summary": "The author describes publishing a game built with AI through iterative design\nand testing, while reflecting on productivity, skill atrophy, and the continued need for human\ndirection. The newsletter also discusses backlash against a game that used AI to fix a performance\nbug and broader gaming news.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51861,7 +51867,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -51891,10 +51897,10 @@
     "summary": "The\narticle alleges that Nvidia CEO Jensen Huang was reinstated despite reported ties to a suspected\nChinese intelligence network and alleged export-control violations. It argues that the Trump\nadministration’s handling of Nvidia threatens U.S. national security and could trigger further\ninvestigations.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": {
-        "points": 262,
-        "comments": 196
+        "points": 342,
+        "comments": 259
       },
       "bluesky": null
     },
@@ -51916,22 +51922,22 @@
       }
     ],
     "state": "scored",
-    "score": 1,
+    "score": 3,
     "tags": [],
     "reason": "A mail-server replacement and Exchange compatibility release does not\n materially affect this reader’s .NET platform, architecture, or coding-tool interests.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": false,
+    "lift": true,
     "summary": "Stalwart 1.2.0 speaks MAPI over HTTP, Exchange Web Services, ActiveSync and Autodiscover, so Outlook, Apple Mail and mobile devices connect to it as they would to an Exchange server. Also in this release: mail rules, read receipts, working hours, room and equipment booking, and the new Stalwart CLI 2.0 with an interactive console.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": {
-        "points": 266,
-        "comments": 136
+        "points": 688,
+        "comments": 345
       },
       "bluesky": null
     },
-    "heat": 2
+    "heat": 3
   },
   {
     "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
@@ -51955,10 +51961,10 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": {
-        "points": 281,
-        "comments": 235
+        "points": 357,
+        "comments": 331
       },
       "bluesky": null
     },
@@ -51979,22 +51985,19 @@
       }
     ],
     "state": "scored",
-    "score": 4,
+    "score": 2,
     "tags": [],
     "reason": "It concerns Arm architecture documentation, which may matter\nindirectly when diagnosing or optimizing .NET applications on ARM64.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "This site offers reference documentation for the AArch64 instruction set and system registers defined by the Armv8-A and Armv9-A architectures.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 906,
-        "comments": 209
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
@@ -52021,14 +52024,11 @@
     "summary": "Hi everyone! For those who don't know me, let me introduce myself. I'm the independent developer behind FSNotes, an open-source note-taking app for macOS and iOS. I've been developing FSNotes for 9...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 539,
-        "comments": 119
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://blog.kagi.com/kagi-mail-public-beta",
@@ -52046,24 +52046,21 @@
       }
     ],
     "state": "scored",
-    "score": 4,
+    "score": 2,
     "tags": [
       "MCP"
     ],
     "reason": "Its read-only MCP server may interest developers integrating\nmail into agent workflows, but the article is primarily a consumer email-service\nannouncement.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Kagi has launched a public beta for a private email and calendar service\nwith open-standard compatibility, AI-assisted organization, and privacy protections. It includes a\nread-only MCP server, supports custom domains and shared addresses, and promises straightforward\ndata export.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 372,
-        "comments": 278
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://twitter.com/ylecun/status/2124550037912920090",
@@ -52080,23 +52077,20 @@
       }
     ],
     "state": "scored",
-    "score": 6,
+    "score": 4,
     "tags": [
       "LLMs"
     ],
     "reason": "It concerns the politics and regulation of open-source language\n models, relevant context for someone using AI tools but not directly about practical development.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 1301,
-        "comments": 719
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://ladybird.org/posts/alpha",
@@ -52113,22 +52107,19 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [],
     "reason": "An early browser alpha for macOS and Linux has little direct\nrelevance to this .NET developer's platform or tooling interests.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Alpha builds of Ladybird are available today for macOS and Linux. They're for early adopters who don't mind bugs and want to help by reporting them.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 1551,
-        "comments": 364
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://reddit.com/r/GamingLeaksAndRumours/comments/1y3jzqe/cyberleek_posted_the_gta_6_xbox_build_executable",
@@ -52152,14 +52143,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 270,
-        "comments": 292
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -52184,14 +52172,11 @@
     "summary": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 1705,
-        "comments": 4
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
@@ -52217,14 +52202,11 @@
     "summary": "Nvidia reinstates Jensen Huang as CEO after an investigation and government\ndiscussions found no stated national-security barrier. The article describes the stock reaction,\nongoing scrutiny, export-control concerns, and planned congressional testimony.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 2239,
-        "comments": 3264
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/mikuta0407/win4wine",
@@ -52251,14 +52233,11 @@
     "summary": "Windows XP の Explorer を Wine 上で Linux のデスクトップシェルとして動かす / Run Windows XP's shell as the Linux desktop on Wine - mikuta0407/win4wine",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 222,
-        "comments": 116
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://blogs.gentoo.org/mgorny/2026/10/27/the-next-circle-of-security-hell",
@@ -52286,14 +52265,11 @@
     "summary": "A few years back I wrote “The modern packager’s security nightmare”. Have things improved since? On the contrary, I feel like we’re slipping down a well-oiled slope with no end in…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 239,
-        "comments": 145
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://github.com/os6/nospeaker",
@@ -52318,14 +52294,11 @@
     "summary": "Nospeaker uses\na MacBook or Magic Trackpad's haptic motor to produce audible speech, tones, and music without\nspeakers. It explains the private macOS APIs, voice synthesis approach, measured frequency range,\ninstallation options, and compatibility caveats.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 291,
-        "comments": 165
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://z.ai/blog/glm-5.4",
@@ -52342,24 +52315,21 @@
       }
     ],
     "state": "scored",
-    "score": 7,
+    "score": 5,
     "tags": [
       "LLMs",
       "Coding agents"
     ],
     "reason": "A coding-focused model release may affect agent\n workflows, but the title alone provides too little evidence about practical capabilities.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 1080,
-        "comments": 350
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot",
@@ -52377,25 +52347,22 @@
       }
     ],
     "state": "scored",
-    "score": 5,
+    "score": 3,
     "tags": [
       "OpenCode",
       "Coding agents"
     ],
     "reason": "It offers an intriguing case study in\nAI-assisted formal proof generation, but Lean and mathematical verification sit outside this\nreader’s main interests.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "AI disclosure: I wrote all text here, but used Agent Duel (an open source battle system on top of OpenCode) to research sources of Lean proofs and generate charts. The recent proof of the Riemann hypothesis came with a statistic attached: the proof is 17 million lines of Lean. Beyond the philosophical questions of what it means to have a proof longer than any human could comprehend, I’m left with a simpler question: is that as large as it sounds?",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 262,
-        "comments": 335
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspended-by-meta-what/10165140280736049",
@@ -52419,14 +52386,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 212,
-        "comments": 78
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://github.com/AFK-surf/xnulinux",
@@ -52443,22 +52407,19 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [],
     "reason": "An intriguing kernel experiment, but it does not concern .NET,\nsoftware architecture, or the AI and developer tools this reader follows.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) - AFK-surf/xnulinux",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 604,
-        "comments": 244
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://spelunkr.tv/",
@@ -52483,14 +52444,11 @@
     "summary": "24/7 synchronized channels of forgotten Internet Archive video. Like cable TV, but weirder.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 957,
-        "comments": 165
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://alvinbunk.wordpress.com/2026/11/01/nespresso-project-olympus",
@@ -52516,14 +52474,11 @@
     "summary": "The article presents\nalleged internal documents about Nespresso reducing coffee quantities in selected capsules while\nclaiming taste and caffeine remain unchanged. It lists affected products and describes consumer\nbacklash, while soliciting donations for further coffee reviews.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 291,
-        "comments": 302
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
@@ -52547,14 +52502,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 257,
-        "comments": 200
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://gl-inet.com/sv-se/blogs/blog/glinet-security-notice-2026-11-20",
@@ -52581,7 +52533,7 @@
     "summary": "Den 20 november 2026 upptäckte GL.iNet en sårbarhet i sina molnbaserade tjänster för fjärrhantering. En obehörig tredje part utnyttjade sårbarheten för att komma åt och installera skadlig programvara på vissa GL.iNet-routrar och KVM-enheter.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": null,
       "bluesky": null
     },
@@ -52610,14 +52562,11 @@
     "summary": "An illustrated, isometric map of San Francisco you can drag and zoom through, with live Muni, BART, ferries, planes, simulated traffic and the real sky.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
-      "hn": {
-        "points": 372,
-        "comments": 113
-      },
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post",
@@ -52635,20 +52584,3116 @@
       }
     ],
     "state": "scored",
-    "score": 5,
+    "score": 3,
     "tags": [
       "Engineering practice"
     ],
     "reason": "It offers a broadly useful writing principle,\nbut provides little specific insight for a working .NET developer or AI-tool user.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Write for your reader: tell them up front who this is for, so they can decide whether to keep reading.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-24T03:41:07Z",
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+    "title": "More predictable notifications on GitHub.com",
+    "source": "Archive: 2026 - GitHub Changelog",
+    "publisher": "Archive: 2026 - GitHub Changelog",
+    "publisher_source": "feed",
+    "author": "Allison",
+    "published": "2026-11-24T16:40:59Z",
+    "published_source": "feed",
+    "arrivals": [
+      {
+        "feed_id": "https://github.blog/changelog/feed/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "GitHub",
+      "Releases"
+    ],
+    "reason": "GitHub notification behavior affects daily\nrepository workflows, though the brief changelog provides limited detail about the actual changes.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity.… The post More predictable notifications on GitHub.com appeared first on The GitHub Blog .",
+    "summary_source": "feed",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+    "title": "These are the gifts developers will actually want",
+    "source": "The GitHub Blog",
+    "publisher": "The GitHub Blog",
+    "publisher_source": "feed",
+    "author": "Lavinia Sfetcu",
+    "published": "2026-11-24T16:00:00Z",
+    "published_source": "feed",
+    "arrivals": [
+      {
+        "feed_id": "https://github.blog/feed/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This promotional holiday gift guide offers no useful technical,\nplatform, or engineering information for the reader.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+    "summary_source": "feed",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "title": "v2.1.332",
+    "source": "Release notes from claude-code",
+    "publisher": "Release notes from claude-code",
+    "publisher_source": "feed",
+    "author": "claude-code-publisher[bot]",
+    "published": "2026-11-25T01:32:14Z",
+    "published_source": "feed-updated",
+    "arrivals": [
+      {
+        "feed_id": "https://github.com/anthropics/claude-code/releases.atom",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "unscored",
+    "score": null,
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview",
+    "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET",
+    "source": ".NET Blog",
+    "publisher": ".NET Blog",
+    "publisher_source": "feed",
+    "author": "Luis Quintanilla",
+    "published": "2026-11-24T18:05:00Z",
+    "published_source": "feed",
+    "arrivals": [
+      {
+        "feed_id": "https://devblogs.microsoft.com/dotnet/feed/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      ".NET runtime"
+    ],
+    "reason": "A new preview .NET document-extraction API could be\nuseful in production applications, though the brief announcement provides limited evidence about its\n capabilities.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Meet DocumentExtractionClient, a preview .NET API that turns PDFs, images, and other documents into structured content, with a set of starter providers to choose from. The post Introducing DocumentExtractionClient (preview): Extract documents in .NET appeared first on .NET Blog .",
+    "summary_source": "feed",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler",
+    "title": "Invariant culture string interpolation with [InterpolatedStringHandler]",
+    "source": "Andrew Lock | .NET Escapades",
+    "publisher": "Andrew Lock | .NET Escapades",
+    "publisher_source": "feed",
+    "author": "Andrew Lock",
+    "published": "2026-11-24T10:00:00Z",
+    "published_source": "feed",
+    "arrivals": [
+      {
+        "feed_id": "https://andrewlock.net/rss.xml",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "C#",
+      ".NET runtime"
+    ],
+    "reason": "Shows a practical C# technique for culture-safe\ninterpolation, preventing locale-dependent formatting bugs in production applications.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture",
+    "summary_source": "feed",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
+    "title": "Three LLM inflection points in twelve months",
+    "source": "Simon Willison's Weblog: Entries",
+    "publisher": "Simon Willison's Weblog: Entries",
+    "publisher_source": "feed",
+    "author": null,
+    "published": "2026-11-24T23:02:07Z",
+    "published_source": "feed",
+    "arrivals": [
+      {
+        "feed_id": "https://simonwillison.net/atom/entries/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 9,
+    "tags": [
+      "Coding agents",
+      "Claude Code",
+      "Claude",
+      "LLMs",
+      "Releases"
+    ],
+    "reason": "It offers\nfirsthand evidence of how rapidly coding agents and frontier models are changing practical software\ndevelopment workflows.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Simon Willison describes three LLM inflection points: reliable\ncoding agents, highly proactive models, and unexpectedly capable 3D/game development. He argues that\n frontier models now transform software creation, making it possible to build complex projects from\nclearly described goals and reducing the need to hand-write most code.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://markrussinovich.github.io/venn-vdm",
+    "title": "Venn: Vector Decision Models - Typed decisions over embeddings you already have",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "markrussinovich.github.io",
+    "publisher_source": "host",
+    "author": "Mark Russinovich",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Top Links"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "LLMs",
+      "Context engineering"
+    ],
+    "reason": "It suggests a practical local layer for\nmaking typed decisions over embeddings, potentially useful in AI-assisted coding and context\nworkflows.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Venn: typed decisions over embeddings. Route, score, filter and compare populations with a small local decision layer.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://syncfusion.com/blogs/post/dotnet-document-chunking-library",
+    "title": "Introducing the Syncfusion .NET Document Chunking Library for AI Applications",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Syncfusion",
+    "publisher_source": "page",
+    "author": "Kavitha Muralitharan",
+    "published": "2026-11-23T15:30:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Top Links"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      ".NET runtime",
+      "LLMs"
+    ],
+    "reason": "A practical .NET library for preparing office\ndocuments for semantic search and RAG, though the brief promotional description offers limited\nevidence.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Explore the new Syncfusion .NET Document Chunking Library to convert Word, PDF, Excel, PowerPoint, and Markdown files into structured, AI-ready chunks for semantic search and RAG applications.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://techcommunity.microsoft.com/t5/educator-developer-blog/build-on-device-text-and-speech-experiences-with-foundry-local/ba-p/4573546",
+    "title": "Build on-device text and speech experiences with Foundry Local for Android",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "techcommunity.microsoft.com",
+    "publisher_source": "host",
+    "author": "arafattehsin",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Top Links"
+      }
+    ],
+    "state": "vetoed",
+    "score": 0,
+    "vetoed_by": "Android",
+    "popularity": null,
+    "heat": 0
+  },
+  {
+    "url": "https://devblogs.microsoft.com/foundry-on-windows/winml-cgc",
+    "title": "Embracing MLIR in Windows ML: Windows-native inferencing built on DX CGC",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Microsoft Foundry on Windows Blog",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-20T17:29:29Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Top Links"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This focuses on Windows-native machine-learning inference, outside\nthe reader's .NET, coding-agent, and production software interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Additional Contributors: Angela Serrano Brummett, Nick Eubanks, Pawan Tahiliani With the release of Windows ML 2.9.42 Experimental, we are expanding on",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://avaloniaui.net/blog/release-12-2",
+    "title": "What's new in Avalonia 12.2",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Avalonia UI",
+    "publisher_source": "page",
+    "author": "Julien Lebosquain",
+    "published": "2026-11-23T14:52:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Top Links"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "C#",
+      ".NET runtime",
+      "Performance"
+    ],
+    "reason": "This is a desktop and mobile UI\nframework release, areas explicitly outside the reader's interests despite its .NET and performance\ncontent.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Avalonia 12.2 adds a Fluent2 theme, backdrop effects, FlexPanel, geometry hit\ntesting, .NET 11 and Android desktop-mode support. It also improves rendering, bindings, XAML size,\nresource lookup, font memory use and WASM responsiveness.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://jetpack.com/resources/is-the-wordpress-mcp-server-slow-i-timed-160-calls-on-my-own-site",
+    "title": "Is the WordPress MCP server slow? I timed 160 calls on my own site.",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Jetpack",
+    "publisher_source": "page",
+    "author": "Adam Pickering",
+    "published": "2026-11-24T02:10:35Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [
+      "MCP",
+      "Performance"
+    ],
+    "reason": "The headline suggests MCP performance testing, but\n the supplied text is unrelated and provides no substantive evidence or useful findings.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Explore Fediverse reactions and discover related articles with more insights, discussions, and updates from across the decentralized social web.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://visioforge.com/help/docs/dotnet/mediablocks/Guides/rtsp-cameras-in-browser-whep",
+    "title": "Show RTSP IP Cameras with Sound in a Web Browser with WHEP (WebRTC) in C#",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "visioforge.com",
+    "publisher_source": "host",
+    "author": "Roman Miniailov",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "C#"
+    ],
+    "reason": "A practical C# example for streaming RTSP camera video and audio\nto browsers with WebRTC, though the evidence is limited to a brief summary.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Show RTSP IP cameras with sound in a web browser over WebRTC (WHEP) from a C# app with sub-second latency, no video re-encoding, no media server.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://blog.elmah.io/new-in-net-11-faster-asp-net-core-apis-with-runtime-async",
+    "title": "New in .NET 11: Faster ASP.NET Core APIs with runtime async",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "elmah.io Blog - .NET Technical tutorials/guides and new features",
+    "publisher_source": "page",
+    "author": "Ali Hamza Ansari",
+    "published": "2026-11-24T08:00:51Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      ".NET runtime",
+      "ASP.NET Core",
+      "Performance",
+      "Diagnostics"
+    ],
+    "reason": "It examines\na major .NET runtime change affecting API performance, allocations, debugging, ExecutionContext, and\n NativeAOT without requiring application code changes.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": ".NET 11 moves async and await work from compiler-generated state machines into the runtime. We build the same console app on .NET 10 and .NET 11, compare live stack traces, and look at what changes for allocations, the JIT, ExecutionContext, NativeAOT, and debugging, without touching your C# code.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://bartwullems.blogspot.com/2026/11/bending-aspire-to-your-will-reset-your.html",
+    "title": "Bending Aspire to your will - Reset your application state with one command",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "bartwullems.blogspot.com",
+    "publisher_source": "host",
+    "author": "Bart Wullems",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      ".NET Aspire",
+      "Testing",
+      "Diagnostics",
+      "Coding agents"
+    ],
+    "reason": "It promises a\npractical Aspire workflow for resetting application state during API testing and debugging,\nincluding how coding agents can work more efficiently.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "I spend a lot of time testing and debugging APIs, and so do my AI agents. Lately I notice that my agents lose time and tokens on it. They lo...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://redbase.app/articles/jsonb-typed-classes",
+    "title": "JSONB or typed classes: what the PostgreSQL planner sees",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "redb",
+    "publisher_source": "page",
+    "author": "Kozin Rinat",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Databases",
+      "Performance"
+    ],
+    "reason": "It promises practical PostgreSQL JSONB\nperformance analysis, relevant to choosing data models and understanding query-planner behaviour in\nproduction systems.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Franck Pachot's JSONB example on our server and the same question in redb Pro: plans, row estimates and plain figures.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://i-programmer.info/news/98-languages/19302-php-86-adds-partial-functions.html",
+    "title": "PHP 8.6 Adds Partial Functions",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "i-programmer.info",
+    "publisher_source": "host",
+    "author": "Kay Ewbank",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 1,
+    "tags": [
+      "Security"
+    ],
+    "reason": "It covers PHP rather than the reader's .NET stack, though\nits vulnerability fixes offer limited general security context.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "PHP 8.6 introduces\npartial function application, read-only property defaults, Duration, clamp, polling, improved stream\n errors, SortDirection, and parameter DocComments. It also incorporates fixes for serious PHP\nvulnerabilities.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://vouched.id/learn/blog/detecting-ai-agents-in-next.js-with-vouched-kya",
+    "title": "Detecting AI Agents in Next.js with Vouched KYA",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "vouched.id",
+    "publisher_source": "host",
+    "author": "Brandon Minnick",
+    "published": "2026-11-19T20:15:44Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [
+      "Identity and auth",
+      "Security"
+    ],
+    "reason": "It concerns identifying AI agents and\nbots, but the Next.js integration and vendor-specific web tooling are outside this reader's primary\n.NET focus.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Add Vouched KYA's Detect to a Next.js app in about 5 minutes to tell humans, AI agents and bots apart, with one function call in proxy.ts.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://css-tricks.com/using-frontend-fallbacks",
+    "title": "Using Fallbacks for a Robust Front-End",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "CSS-Tricks",
+    "publisher_source": "page",
+    "author": "Steve Frenzel",
+    "published": "2026-11-23T14:21:44Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Frontend"
+    ],
+    "reason": "This is generic front-end guidance, an excluded subject for\n a reader focused on .NET and backend systems.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://meziantou.net/finding-slow-requests-with-aspire-and-an-ai-agent.htm",
+    "title": "Finding slow requests with Aspire and an AI agent",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Meziantou's blog",
+    "publisher_source": "page",
+    "author": "Gérald Barré",
+    "published": "2026-11-23T12:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      ".NET Aspire",
+      "Diagnostics",
+      "Performance",
+      "Coding agents"
+    ],
+    "reason": "It connects\nAspire tracing, query-heavy request diagnosis, and AI-assisted investigation—directly useful for\nimproving production .NET services.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A dump shows what a process is doing, not which request is slow. Give an AI agent the traces of an Aspire application, and let it find the endpoint that runs 201 queries.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://palettevault.github.io/blog/oklch-css-guide",
+    "title": "OKLCH in CSS: A Better Way to Work with Colors",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Palette Vault",
+    "publisher_source": "page",
+    "author": "Palette Vault",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Frontend"
+    ],
+    "reason": "This is a CSS color-design article about frontend\ndevelopment, which is explicitly outside the reader's interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Learn how OKLCH works in CSS, why perceptual uniformity matters, and how to build consistent color palettes, accessible interfaces, and dark themes.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://kirupa.com/html5/creating_morph_animation_without_morphing.htm",
+    "title": "Creating a Morph Animation Without Actually Morphing",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "KIRUPA",
+    "publisher_source": "page",
+    "author": "Kirupa Chinnathambi",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Frontend"
+    ],
+    "reason": "This is a frontend CSS animation technique, outside the\nreader's stated interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Fake a shape morph with plain CSS by animating border-radius, clip-path points, crossfades, and a squash-and-swap trick. Includes a live demo.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://every-layout.dev/",
+    "title": "Every Layout: Learn to write better, resilient CSS",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "every-layout.dev",
+    "publisher_source": "host",
+    "author": "Heydon Pickering & Andy Bell",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Web and Cloud Development"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Frontend"
+    ],
+    "reason": "It is a CSS layout learning resource about frontend web\ndevelopment, which this reader explicitly excludes.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Every Layout teaches resilient CSS\nthrough intrinsic, composable layout patterns that reduce breakpoints and magic numbers. It offers\nfree introductory material alongside paid book, site, components, and code generators.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://arintonakos.github.io/DataVo-DBMS/blog/part-1-where-it-wins-and-where-it-loses",
+    "title": "I wrote an embedded database and Postgres sync engine in C#. Here is where it wins and where it loses.",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "DataVo-DBMS",
+    "publisher_source": "page",
+    "author": "Akos Arinton",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": ".NET and Visual Studio"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "C#",
+      ".NET runtime",
+      "Databases",
+      "Performance",
+      "Distributed systems"
+    ],
+    "reason": "A\nmeasured pure-C# embedded database and PostgreSQL sync engine directly addresses practical .NET\ndata, performance, and offline-first system design.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Part 1 of 7: In-process SQL, SIMD vector search, Z-set incremental views, and offline-first Postgres sync in pure .NET 10, measured across macOS, Linux, and Windows.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://c-sharpcorner.com/article/stopping-ef-core-from-loading-the-same-related-data-more-than-once",
+    "title": "Stopping EF Core From Loading the Same Related Data More Than Once",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "C# Corner",
+    "publisher_source": "page",
+    "author": "Niharika Gupta",
+    "published": "2026-11-23T18:16:05Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": ".NET and Visual Studio"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Entity Framework"
+    ],
+    "reason": "Practical EF Core guidance on avoiding N+1 queries\nand excessive loading directly improves data-access performance in production .NET applications.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Learn how EF Core loads related data and how to avoid N+1 queries, oversized joins, and unnecessary entity loading with eager loading, projection, and identity resolution.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://zed.dev/extensions/csharp",
+    "title": "C# Zed Extension",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Zed",
+    "publisher_source": "page",
+    "author": "Zed Extensions",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": ".NET and Visual Studio"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      "Editors and IDEs",
+      "MCP"
+    ],
+    "reason": "It briefly explains Zed's extension model,\nincluding language tooling and MCP servers, but offers little practical detail for a .NET\ndeveloper.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The FAQ describes Zed extensions, which can provide language support, themes,\n debuggers, MCP servers, and icon themes. Extensions are written in Rust, compiled to WebAssembly,\nand published through GitHub submodules.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/OnurGumus/zero-csharp",
+    "title": "Zero C# - C# compiled to small native programs with no .NET runtime and no garbage collector",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": "Onur Gumus",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": ".NET and Visual Studio"
+      }
+    ],
+    "state": "scored",
+    "score": 9,
+    "tags": [
+      "C#",
+      ".NET runtime",
+      "Performance"
+    ],
+    "reason": "It shows how to compile familiar C#\ninto tiny native programs across unusual targets while explaining the trade-offs of eliminating the\nruntime and garbage collector.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Zero C# is a C# toolchain for producing small native\nbinaries without the .NET runtime or garbage collector. It supports numerous platforms, arenas for\nmanual memory management, selected language features and libraries, GPU kernels, and extensive\nsamples and tests.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://passenger-ide.net/",
+    "title": "Passenger - The free IDE for C# and .NET with debugger, profiler and Hot Reload, built in",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Passenger",
+    "publisher_source": "page",
+    "author": "Zaneris Team",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": ".NET and Visual Studio"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "C#",
+      ".NET runtime",
+      "Diagnostics",
+      "Editors and IDEs",
+      "MCP"
+    ],
+    "reason": "A\ncross-platform .NET IDE with built-in debugging, profiling, Hot Reload and MCP support directly\naffects this reader's daily development workflow.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A free, open-source C# and .NET IDE for Windows, macOS and Linux: its own debugger, Hot Reload and profiler, .NET MAUI on devices, and an MCP server for agents.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://roundthecode.com/dotnet-tutorials/add-microsoft-learn-mcp-server-dotnet-claude-code",
+    "title": "Add the Microsoft Learn MCP server for .NET in Claude Code",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "roundthecode.com",
+    "publisher_source": "host",
+    "author": "David Grace",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Claude Code",
+      "MCP",
+      ".NET runtime"
+    ],
+    "reason": "It promises a practical way to\nconnect Claude Code with authoritative .NET documentation through MCP.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.8",
+    "title": "OpenClaw v2026.11.8 Release",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": "tideclaw-bot",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [
+      "Releases"
+    ],
+    "reason": "This is a release announcement for an unfamiliar AI tool,\nwith too little detail to establish meaningful relevance to a .NET developer.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "OpenClaw v2026.11.8 314 commits · 210 pull requests · 86 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release n...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks",
+    "title": "Here are 4 things you didn’t know you could do with Gemini Canvas",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Google",
+    "publisher_source": "page",
+    "author": "Google",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      "LLMs"
+    ],
+    "reason": "Gemini Canvas offers AI-assisted app building and writing\nworkflows, but the promotional blurb provides little evidence of depth or practical value.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Boost productivity with Google Gemini Canvas. Build web apps, create custom study tools, and refine writing side-by-side. Try it in your next chat.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://auth0.com/blog/registering-mcp-clients-with-cimd-in-auth0",
+    "title": "Registering MCP Clients with CIMD in Auth0",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Auth0 - Blog",
+    "publisher_source": "page",
+    "author": "Andrea Chiarelli",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "MCP",
+      "Identity and auth",
+      "Security"
+    ],
+    "reason": "It gives practical guidance for\nsecurely registering MCP clients with Auth0, including CIMD, OAuth flows, validation rules, and SSRF\n protections.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article explains how Client ID Metadata Documents replace dynamic\nclient registration for MCP clients using Auth0. It covers CIMD document structure, dynamic and\nmanual registration, tenant configuration, validation constraints, authorization flows, and security\n considerations.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://cloudwars.com/ai/upgrades-to-microsoft-iqs-infuse-agents-with-greater-organizational-intelligence",
+    "title": "Upgrades to Microsoft IQs Infuse Agents With Greater Organizational Intelligence",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Cloud Wars",
+    "publisher_source": "page",
+    "author": "Tom Smith",
+    "published": "2026-11-23T15:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [],
+    "reason": "This is broad Microsoft organizational AI news, not a concrete change\n to .NET, coding agents, or tools this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "At last week's Ignite conference, Microsoft outlined enhancements to the four underpinnings of its IQ intelligence layer: Work IQ, Fabric IQ, Foundry IQ, and Web IQ.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/cwoodruff/squad-book",
+    "title": "Mastering Squad eBook and sample",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": "Chris Woodruff",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "Coding agents",
+      "GitHub Copilot",
+      "Claude Code",
+      "OpenCode",
+      "Cursor"
+    ],
+    "reason": "It\noffers practical, hands-on guidance for coordinating AI coding agents across the hosts this reader\nuses, including production operations and extensibility.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The project is a two-volume\nebook teaching Squad, a multi-agent coordination system, from initialization through production use\nand SDK extension. It includes a Tasktrack companion project, exercises, source walkthroughs,\ncoverage checks, and guidance for using Squad across several AI hosts.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "title": "How to build and maintain an agentic evaluation",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "huggingface.co",
+    "publisher_source": "host",
+    "author": "Hugging Face Team",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 9,
+    "tags": [
+      "Evals",
+      "Coding agents"
+    ],
+    "reason": "It provides a rigorous, practical method for\ndesigning, validating, and maintaining evaluations that reveal how agent harnesses and models\nactually perform.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article explains how agentic evaluations evolved, describes their\ncomponents, and walks through building one for physics data analysis. It emphasizes reusable\ninfrastructure, trace inspection, adversarial grader testing, transparent evidence, and measuring\nconsistency rather than relying only on aggregate scores.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://joyfulcraftsmen.com/ai-center-of-excellence",
+    "title": "AI Center of Excellence: How to build one in 90 days",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "SQLServerCentral",
+    "publisher_source": "page",
+    "author": "Joyful Craftsmen",
+    "published": "2026-11-23T23:36:30Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      "Engineering practice"
+    ],
+    "reason": "It may offer useful guidance on organizing AI\nadoption, but the summary is too thin to show practical relevance to a .NET developer.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A practical guide to building an AI Center of Excellence, from choosing the right operating model and defining ownership to setting up governance and a 90-day launch plan. The post...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://jimbobbennett.dev/blogs/reduce-the-cost-of-evals",
+    "title": "8 ways to reduce the cost of evals",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "JimBobBennett",
+    "publisher_source": "page",
+    "author": "Jim Bennett",
+    "published": "2026-11-23T15:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Evals"
+    ],
+    "reason": "Practical cost-cutting techniques for evaluating AI systems\ncould make regular eval runs affordable and improve the reliability of tools this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Engineers told me they'd stopped running evals because of the cost. I spent about $84 testing 8 ways to cut eval cost, from code checks and sampling to trimming traces, decision models and cheaper judges. Some came out 600x cheaper for similar accuracy.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://apievangelist.com/2026/11/23/who-is-accountable-for-the-agent",
+    "title": "Who Is Accountable For The Agent?",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "API Evangelist",
+    "publisher_source": "page",
+    "author": "Kin Lane",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Coding agents",
+      "Security"
+    ],
+    "reason": "Accountability for deployed AI agents\nmatters to developers using coding agents, but the limited excerpt provides insufficient evidence of\n practical depth.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Security still matters, and nothing here argues otherwise. But the question I keep hearing in rooms where people are trying to put AI agents to work isn’t wh...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://couchbase.com/blog/production-readiness-checklist-vector-agent-workloads",
+    "title": "Production Readiness Checklist for Vector and Agent Workloads",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "couchbase.com",
+    "publisher_source": "host",
+    "author": "Hannah Laurel",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Coding agents",
+      "LLMs",
+      "Databases"
+    ],
+    "reason": "A production checklist for vector\nand agent workloads could help developers operationalize AI systems, but the title alone provides\nlimited evidence of depth.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://blog.scottlogic.com/2026/11/24/jev-is-all-you-need-the-advent-of-decision-models.html",
+    "title": "Jev Is All You Need? The Advent of Decision Models",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Scott Logic",
+    "publisher_source": "page",
+    "author": "James Strong",
+    "published": "2026-11-24T00:00:00Z",
+    "published_source": "slug",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "LLMs"
+    ],
+    "reason": "Decision models are a potentially useful new AI tool, but the\nbrief description provides limited evidence about practical value for .NET developers.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "TypeSafe AI's Jev produces decisions rather than tokens, and it has spawned a whole new class of 'decision models'. I look at what makes it different and show some practical use cases, as well as one more 'doomonstrative'.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://thoughtworks.com/insights/blog/generative-ai/understanding-context-development-lifecycle",
+    "title": "Understanding the context development lifecycle",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Thoughtworks",
+    "publisher_source": "page",
+    "author": "Ni Wang",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Context engineering"
+    ],
+    "reason": "The topic may offer useful context-engineering\npractice for managing AI applications, but the minimal description provides little evidence of depth\n or practical value.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "What is the context development lifecycle? And what can it tell us about how organizations build and manage AI systems and applications?",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://blog.postman.com/agentic-sdlc-part-1-design-with-the-context-graph",
+    "title": "Agentic SDLC Part 1: Design with the Context Graph",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Postman Blog",
+    "publisher_source": "page",
+    "author": "Talia Kohan",
+    "published": "2026-11-23T16:00:22Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Coding agents",
+      "Context engineering",
+      "API design",
+      "Claude"
+    ],
+    "reason": "It offers\na practical agent-assisted API design workflow, but the brief description provides too little\nevidence to assess its depth or usefulness.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Use the Postman Context Graph to design an API feature before Claude writes code. Watch the design phase of the agentic SDLC, then try it.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://irina.codes/a-queue-is-a-shock-absorber-not-a-pump",
+    "title": "A Queue Is a Shock Absorber, Not a Pump",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "irina.codes",
+    "publisher_source": "host",
+    "author": "Irina Dominte",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Messaging and events",
+      "Distributed systems",
+      "Software design"
+    ],
+    "reason": "The\ntitle suggests a useful argument about queue semantics and backpressure in distributed systems, but\nthe article's depth cannot be judged from the headline alone.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://availagility.co.uk/2026/11/23/agile-transformation-results-need-a-hypothesis-not-a-goal",
+    "title": "Agile Transformation Results Need a Hypothesis, Not a Goal",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "AvailAgility",
+    "publisher_source": "page",
+    "author": "Karl Scotland",
+    "published": "2026-11-23T10:58:03Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "Engineering practice"
+    ],
+    "reason": "It offers a potentially useful way to evaluate\nagile transformations against outcomes, though the brief evidence provides little practical\ndetail.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Agile transformation results not showing up? Why transformations stall when they aren't treated as a hypothesis, and how to tie them to business outcomes.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://codemanship.wordpress.com/2026/11/23/what-is-productivity-in-a-learning-process",
+    "title": "What Is Productivity in a Learning Process?",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Codemanship's Blog",
+    "publisher_source": "page",
+    "author": "Jason Gorman",
+    "published": "2026-11-23T11:09:59Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [
+      "Engineering practice"
+    ],
+    "reason": "It gestures at software-development learning\nand productivity, but the excerpt is too thin to show practical insight for a working .NET\ndeveloper.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Just a quick post to pose a question that I increasingly believe highlights just how much most of us in software development have been wrong-headed about this thing we – very loosely – …",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://tamirdresher.com/blog/2026/11/23/durable-workflows-external-state-consistency",
+    "title": "Durable Doesn't Mean Still in Stock",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "tamirdresher.com",
+    "publisher_source": "host",
+    "author": "Tamir Dresher",
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "slug",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [],
+    "reason": "The title hints at a design or reliability lesson, but provides too\nlittle evidence to establish relevance to this reader.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://liminalarc.co/2026/11/accelerating-modernization-roi",
+    "title": "Accelerating Modernization ROI",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "LiminalArc",
+    "publisher_source": "page",
+    "author": "Melissa Roberts",
+    "published": "2026-11-23T14:12:10Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      "Engineering practice"
+    ],
+    "reason": "It offers a potentially useful\ndelivery-prioritization idea, but the sparse teaser provides little evidence of depth or direct\nrelevance.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Waiting on results usually isn’t a delivery problem. It’s a scope problem: too much at once, in too many places, with no clear first priority. Video",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://a.bigmachine.io/throw-the-prototype-away-or-polish-it",
+    "title": "Throw the prototype away or polish it?",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Big Machine",
+    "publisher_source": "page",
+    "author": "Rob Conery",
+    "published": "2026-11-23T22:08:17Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 1,
+    "tags": [],
+    "reason": "The fragment offers too little evidence to connect the piece reliably\n to this reader's technical interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The fall cohort was supposed to be about skills. Most of the hours ended up being about ambition.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://helloitsliam.com/2026/11/23/understanding-ourselves-better",
+    "title": "Understanding Ourselves Better",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Liam Cleary [MVP Alumni and MCT]",
+    "publisher_source": "page",
+    "author": "Liam Cleary",
+    "published": "2026-11-23T16:54:53Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This article focuses on personal health and wellness, outside the\nreader’s professional interests in .NET, software engineering, and coding tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Explore Andrew Huberman's Protocols and discover how better sleep, exercise, nutrition, focus, and daily habits can improve your health and well-being.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://oreilly.com/radar/when-one-task-becomes-another",
+    "title": "When One Task Becomes Another",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "O’Reilly Media",
+    "publisher_source": "page",
+    "author": "Wendi Soto",
+    "published": "2026-11-23T11:49:21Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Design, DevOps and Methodology"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "Coding agents",
+      "Security"
+    ],
+    "reason": "It offers a practical control for\npreventing autonomous coding agents from exceeding their authority as tasks evolve.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Autonomous agents can retain a legitimate goal while generating workarounds that move beyond the authority granted for the original task. Wendi Soto separates task-lineage failures from scope-identification failures and argues that they require different controls. Her proposed safeguard is external reauthorization at material task transitions. The surrounding system must decide whether a new action is permitted rather than letting the agent’s pursuit of completion decide.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://c-sharpcorner.com/article/finding-slow-queries-in-sql-server-using-query-store-wait-statistics",
+    "title": "Finding Slow Queries in SQL Server Using Query Store Wait Statistics",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "C# Corner",
+    "publisher_source": "page",
+    "author": "Riya Patel",
+    "published": "2026-11-24T04:53:29Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Database"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "SQL Server",
+      "Performance",
+      "Diagnostics"
+    ],
+    "reason": "Practical SQL Server guidance\n for using Query Store wait statistics to diagnose blocking, I/O, contention, and slow-query\ncauses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Learn how to enable and analyze SQL Server Query Store wait statistics to identify blocking, I/O, and resource contention behind slow queries.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://blog.sqlauthority.com/2026/11/24/fastest-way-to-count-rows-in-sql-server",
+    "title": "The Fastest Way to Count Rows in SQL Server: I Asked Ten DBAs",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "SQL Authority with Pinal Dave",
+    "publisher_source": "page",
+    "author": "Pinal Dave",
+    "published": "2026-11-24T01:30:26Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Database"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "SQL Server"
+    ],
+    "reason": "Practical SQL Server row-counting techniques could\nimprove query performance, but the brief description provides too little evidence to assess depth.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The fastest way to count rows in SQL Server depends on your goal. Compare COUNT, narrow indexes, and approximate metadata counts.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://red-gate.com/simple-talk/databases/postgresql/postgresql-bloat-after-vacuum",
+    "title": "PostgreSQL bloat after VACUUM: why it happens, and how to fix it",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Simple Talk",
+    "publisher_source": "page",
+    "author": "Chandan Shukla",
+    "published": "2026-11-23T12:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Database"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "Databases"
+    ],
+    "reason": "Practical PostgreSQL maintenance guidance helps diagnose\nstorage growth and keep production databases healthy.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "VACUUM ran, dead rows are zero, yet tables and indexes keep growing. See four causes of PostgreSQL bloat, tested on 18.4, and how to fix each one.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://irina.codes/scaling-out-your-consumers-can-take-down-your-database",
+    "title": "Scaling Out Your Consumers Can Take Down Your Database",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "irina.codes",
+    "publisher_source": "host",
+    "author": "Irina Dominte",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Database"
+      }
+    ],
+    "state": "unscored",
+    "score": null,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://mssqltips.com/sqlservertip/11782/is-the-dba-dead",
+    "title": "Is the DBA dead?",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "mssqltips.com",
+    "publisher_source": "host",
+    "author": "Daniel Calbimonte",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Database"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Databases"
+    ],
+    "reason": "The title suggests a relevant argument about the future of\n database administration, but the lack of article text limits confidence in its value.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://writerswrite.co.za/5-things-beginner-novelists-get-wrong",
+    "title": "5 Things Beginner Novelists Get Wrong",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Writers Write",
+    "publisher_source": "page",
+    "author": "Writers Write",
+    "published": "2026-11-24T01:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Writing"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This article is about fiction writing, unrelated to the reader’s\ninterests in .NET, software engineering, or AI-assisted coding.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Avoid these 5 common fiction writing mistakes and learn how to strengthen your plot, develop your characters, and write a better novel.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://files.community/blog/posts/v4-3-4",
+    "title": "Announcing Files v4.3.4",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "files.community",
+    "publisher_source": "host",
+    "author": "Files Team",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Tools"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Windows desktop"
+    ],
+    "reason": "This appears to be a release of the Windows Files\nfile manager, which is outside the reader's stated interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/builtbybel/FluentCleaner",
+    "title": "FluentCleaner - A transparent, community-powered CCleaner alternative for Windows",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": "Belim",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Tools"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "A Windows cleanup utility is unrelated to the reader’s .NET, software\n architecture, or AI-assisted coding interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "FluentCleaner is the transparent, community-powered CCleaner alternative for Windows. - builtbybel/FluentCleaner",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
+    "title": "Google alternative Kagi launches an email service",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "The Verge",
+    "publisher_source": "page",
+    "author": "Jay Peters",
+    "published": "2026-11-24T00:02:52Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Tools"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a consumer email-service launch unrelated to .NET, software\nengineering, or the AI and developer tools this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Kagi has launched a public\nbeta of Kagi Mail, an email service offering aliases, custom domains, 50GB of storage, and a\ncalendar. It costs $99 per year or comes with Kagi Ultimate, with mobile apps and contacts planned\nfor later.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://devolutions.net/blog/devolutions-unigetui-schedule-script-and-approve-software-installations",
+    "title": "Devolutions UniGetUI: schedule, script, approve installs",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Devolutions",
+    "publisher_source": "page",
+    "author": "Adam Listek",
+    "published": "2026-11-23T12:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "Tools"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Windows desktop"
+    ],
+    "reason": "This is Windows software-management tooling, a\nsubject explicitly outside the reader’s interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Automate installations on the computers you manage. Schedule updates, reuse a package bundle, script Devolutions UniGetUI, and approve installations with Devolutions Agent.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/devolutions/ironrdp",
+    "title": "IronRDP - A Rust implementation of the Microsoft Remote Desktop Protocol, with a focus on security",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": "Devolutions Team",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "Security"
+    ],
+    "reason": "Useful for .NET developers integrating secure RDP clients\nor servers, though the implementation and ecosystem are primarily Rust-focused.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "IronRDP\nis a modular, fuzzed Rust implementation of Microsoft RDP with client, server, proxy, graphics,\nvirtual-channel, and security support. It provides native, WebAssembly, and C#/.NET bindings,\ncommand-line tools, libraries, examples, and guidance for building and contributing.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious",
+    "title": "Meta throws out its net-zero goal. Its competitors should be furious",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "TechCrunch",
+    "publisher_source": "page",
+    "author": "Tim De Chant",
+    "published": "2026-11-23T17:13:45Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is tech-industry sustainability news, outside the reader's\ninterests in .NET, software engineering, and practical AI tooling.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Meta walked back its 2030 net-zero goal in its 2026 sustainability report, a decision that could send ripples throughout the tech industry.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://tech.slashdot.org/story/26/11/23/0657200/us-intelligence-chief-predicts-more-tech-outages-as-systems-undergo-upgrades",
+    "title": "US Intelligence Chief Predicts More Tech Outages As Systems Undergo Upgrades",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "tech.slashdot.org",
+    "publisher_source": "host",
+    "author": "BeauHD",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "scored",
+    "score": 1,
+    "tags": [
+      "Security"
+    ],
+    "reason": "It offers a broad warning about outages and cybersecurity,\nbut no actionable insight for .NET systems or production engineering.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Director of National Intelligence Jay Clayton warned Sunday that Americans should expect more technology outages as companies and government agencies modernize aging infrastructure. Speaking on CNN, Clayton said the upgrades are necessary to improve performance and cybersecurity but will inevitably ...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing",
+    "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "TechCrunch",
+    "publisher_source": "page",
+    "author": "Sarah Perez",
+    "published": "2026-11-23T15:04:01Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is technology-industry and political business reporting about\nNvidia, outside the reader’s interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
+    "title": "Jensen Huang is back as Nvidia’s CEO",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "The Verge",
+    "publisher_source": "page",
+    "author": "Emma Roth",
+    "published": "2026-11-23T14:04:24Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is corporate leadership and national-security news about Nvidia,\n not a practical development platform, tool, release, or engineering practice\ntopic.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Nvidia’s board reinstated Jensen Huang as CEO after reviewing allegations and\nconsulting senior US government officials. The investigation will continue, while interim leadership\n returns to its prior roles and Nvidia’s shares and AI-market position remain central concerns.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials",
+    "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "BleepingComputer",
+    "publisher_source": "page",
+    "author": "Lawrence Abrams",
+    "published": "2026-11-23T19:42:20Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Security"
+    ],
+    "reason": "It reports an exploited Azure API Management vulnerability,\n but Azure cloud content is outside this reader's interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://geekwire.com/2026/microsofts-brad-smith-on-trumps-data-center-tax-threat-you-cant-support-helsinki-from-new-jersey",
+    "title": "Microsoft’s Brad Smith on Trump’s data center tax threat: ‘You can’t support Helsinki from New Jersey’",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "GeekWire",
+    "publisher_source": "page",
+    "author": "Todd Bishop",
+    "published": "2026-11-23T13:49:08Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is political and corporate business reporting about Microsoft's\ndata-center strategy, not a practical development or tooling change for this reader.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Microsoft President Brad Smith pushed back politely Sunday on President Trump's threat to tax U.S. companies that build data centers abroad, saying most data centers must be close to their customers. He also addressed Microsoft's ballroom commitment and reported ByteDance talks.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://windowslatest.com/2026/11/23/microsoft-built-a-near-perfect-native-winui-search-for-windows-11-but-it-ignores-your-moved-taskbar-and-its-design-vp-says-a-fix-is-coming-with-no-date",
+    "title": "Microsoft built a near-perfect native WinUI Search for Windows 11, but it ignores your moved taskbar, and its design VP says a fix is coming with no date",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Windows Latest",
+    "publisher_source": "page",
+    "author": "Abhijith M B",
+    "published": "2026-11-23T13:20:58Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Windows desktop"
+    ],
+    "reason": "This concerns Windows 11 taskbar and WinUI desktop\nbehaviour, which is explicitly outside the reader's interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Windows 11's new WinUI Search ignores vertical and top taskbars. Microsoft confirms a fix is in the works, but it may only arrive next year.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://joho-todai.com/en/tower-records-11-million-personal-data-breach",
+    "title": "Tower Records Data Breach Exposes About 11 Million Personal Records; 10.21 Million Login Records Include Password Hashes and Former Members",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Joho no Todai",
+    "publisher_source": "page",
+    "author": "Joho Todai",
+    "published": "2026-11-23T15:40:18Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Security",
+      "Identity and auth"
+    ],
+    "reason": "A large breach involving password\nhashes offers practical lessons for credential protection, password reuse, and incident response in\nproduction systems.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Unauthorized access to Tower Records Online exposed about 11 million personal records. More than 10.21 million login records included password hashes, and former members are also affected. Users who reused their password should prepare for potential spillover to other services.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
+    "title": "White House brags that Trump was ‘totally involved’ in getting Jensen reinstated",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "The Verge",
+    "publisher_source": "page",
+    "author": "Stevie Bonifield",
+    "published": "2026-11-23T16:30:11Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is political and corporate news about Nvidia leadership, outside\n the reader's .NET, software engineering, and coding-tool interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article reports\n that Donald Trump publicly claimed involvement in Jensen Huang's reinstatement as Nvidia CEO. It\nsays Nvidia cited input from senior U.S. government officials regarding national-security\nconcerns.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://windowscentral.com/software-apps/i-just-fell-back-in-love-with-windows-8-because-of-this-browser-extension",
+    "title": "I just fell back in love with Windows 8 because of this browser extension",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "Windows Central",
+    "publisher_source": "page",
+    "author": "Sean Endicott",
+    "published": "2026-11-23T12:14:44Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/24/dew-drop-november-24-2026-4799/",
+        "section": "General"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Windows desktop"
+    ],
+    "reason": "This is a Windows interface and\nbrowser-customization piece, outside the reader's .NET, architecture, and developer-tool\ninterests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Metro Start turns your browser's new tab page into a customizable Metro-style Start screen. After trying it, I remembered why Microsoft's tiled interface had so many fans.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=09213cdc-9f30-4e82-aa6f-9b6e8d82dab3&redirect_uri=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fauth%2Foauth2callback%2Fproviderid%2Fdefault&referer=https%3A%2F%2Ftechcommunity.microsoft.com%2Fblog%2F-%2Fintroducing-gpt-image-2-6-flare-and-sunburst-in-microsoft%2F4573002&response_type=code&scope=User.Read+openid+email+profile+offline_access&state=n7Uro-ek5A_MbY-Y9vBGd7N3GTFtyrYiLPEFsYf0cC2RtINUuV3NCrPR6DMVXIE9ujGjC6tPMpYxG_jLEuF3NGv3K0BLmFxcJUBMT6V67iu3YhqNhueDpt3KmCNN4MkW9J6uMQ6EUlna_ULq5_75JKuEW4wB7TdH4O_y8CzU6NppIADAsJYMIE-iR58prVDxeLDxvk-XUA7C-Mod8KuvlPB9nUp_oCckhaSttH9xLEY",
+    "title": "Introducing GPT-image-2.6 Flare and Sunburst in Microsoft Foundry",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "login.microsoftonline.com",
+    "publisher_source": "host",
+    "author": "Alexander Hughes",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-25T03:41:09Z",
+        "via_item": "https://alvinashcraft.com/2026/11/19/dew-drop-november-19-2026-4796/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [
+      "LLMs",
+      "Releases"
+    ],
+    "reason": "It announces an image-model release, but Microsoft\nFoundry is Azure-focused and outside this reader’s main interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+    "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
+    "source": "Hacker News",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a theoretical matrix multiplication result with no apparent\nconnection to the reader’s .NET, software engineering, or coding-agent interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
       "hn": {
-        "points": 314,
-        "comments": 157
+        "points": 221,
+        "comments": 73
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://prismml.com/news/bonsai-2-5-27b",
+    "title": "Ternary Bonsai 2.5 27B",
+    "source": "Hacker News",
+    "publisher": "prismml.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": "2026-11-24T00:00:00Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "LLMs",
+      "Coding agents",
+      "Releases"
+    ],
+    "reason": "This release promises stronger local\n agentic coding and tool use, though the brief description provides limited evidence about practical\n improvements.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Ternary Bonsai 2.5 27B brings substantially stronger agentic coding, multi-turn tool use, and multi-step task execution to the same 5.9 GB footprint.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 369,
+        "comments": 126
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist",
+    "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+    "source": "Hacker News",
+    "publisher": "Novara Media",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-24T15:51:27Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "A sensational, unsupported claim about Anthropic employees offers no\npractical insight into tools, releases, or coding practice.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Employees at US artificial intelligence company Anthropic openly talk about “overthrowing the US government” and “taking over the world”, a world-renowned physicist has claimed.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 203,
+        "comments": 109
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24",
+    "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
+    "source": "Hacker News",
+    "publisher": "reuters.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [],
+    "reason": "A Microsoft outage may offer engineering lessons, but the title alone\n provides too little evidence of relevance to this reader.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 229,
+        "comments": 207
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+    "title": "Active intrusion campaign against Check Point security management servers",
+    "source": "Hacker News",
+    "publisher": "greynoise.io",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Security"
+    ],
+    "reason": "This reports an active intrusion campaign, offering timely\nsecurity awareness for developers and operators responsible for protecting production\ninfrastructure.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "GreyNoise recently discovered an intrusion campaign targeting Check Point Security Management Servers, with confirmed attack activity between October 17th and November 2nd, 2026, impacting at least 22 distinct organizations globally.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 271,
+        "comments": 139
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://hypercritical.co/2026/11/23/jetty-pro",
+    "title": "Jetty Pro",
+    "source": "Hacker News",
+    "publisher": "hypercritical.co",
+    "publisher_source": "host",
+    "author": null,
+    "published": "2026-11-23T00:00:00Z",
+    "published_source": "slug",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "Coding agents"
+    ],
+    "reason": "It offers a detailed, firsthand account of using an AI\n coding agent to turn a supposedly simple personal Mac utility into a substantial\nproduct.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The author describes building Jetty Pro, a customizable Dock replacement, after\n an AI agent modernized and generalized an older app. Months of refinement produced a polished\nunsandboxed macOS product with extensive customization and private API integrations.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 286,
+        "comments": 126
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-tracks-1236956924",
+    "title": "Tidal bans AI-generated music",
+    "source": "Hacker News",
+    "publisher": "Variety",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-24T15:06:26Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This concerns a music platform's content policy, unrelated to .NET\ndevelopment, software engineering, or the AI tools this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The music streaming service Tidal said Tuesday that it would ban tracks it believes are completely AI-generated starting next month,",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+    "title": "Anthropic breaks below $83 IPO price",
+    "source": "Hacker News",
+    "publisher": "Bloomberg.com",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-24T11:19:24Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is AI-industry financial news, not a practical release,\ncapability change, or engineering account relevant to the reader.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Anthropic PBC shares traded below their $83 initial public offering price for the first time, wiping out gains for investors who piled into the artificial intelligence lab’s record-setting debut last week.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 361,
+        "comments": 712
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+    "title": "GTA 6 Running on Windows",
+    "source": "Hacker News",
+    "publisher": "twitter.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is gaming news, outside the reader’s professional interests in\n.NET, software engineering, and AI coding tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 317,
+        "comments": 403
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
+    "title": "LLM agents work for their parent companies, not for you",
+    "source": "Hacker News",
+    "publisher": "michaelharley.net",
+    "publisher_source": "host",
+    "author": null,
+    "published": "2026-11-01T13:02:00Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "Claude",
+      "Coding agents",
+      "LLMs"
+    ],
+    "reason": "A practical account of an agent\nrefusing a user-requested workaround, highlighting trust and platform-policy limits developers\nshould understand.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "I built an Instagram-to-Bandcamp tool with Claude, but when the API broke, the model refused to help me work around it, while happily downloading from YouTube instead, which pays the artist nothing. That hypocrisy exposed why these models can't be trusted: they work for their parent companies, not for me.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 942,
+        "comments": 392
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://kadoa.com/congress/insights/trump-nvidia",
+    "title": "Who in Washington owns and trades Nvidia stock",
+    "source": "Hacker News",
+    "publisher": "Congress Trading Monitor",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is political stock-trading coverage, unrelated to .NET\ndevelopment, software engineering, or the reader’s tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Trump's Nvidia stock and 43 trades this year, and the 37 members of Congress who traded NVDA, around Jensen Huang's resignation and reinstatement.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 281,
+        "comments": 164
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia",
+    "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
+    "source": "Hacker News",
+    "publisher": "deucalionn.vercel.app",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a crypto prediction-market insider-trading investigation,\noutside the reader’s interests in .NET, software engineering, and coding tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Enquête forensic on-chain : 4 648 $ injectés à 6,5 ¢, 89 minutes avant le post de Donald Trump et 11h avant le communiqué officiel de NVIDIA (+1 438 % ROI).",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 469,
+        "comments": 268
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
+    "title": "Worshipping at the altar of Brendan Gregg",
+    "source": "Hacker News",
+    "publisher": "Farid Zakaria’s Blog",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-12T18:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "Performance"
+    ],
+    "reason": "Brendan Gregg's performance engineering work may\ninterest a .NET developer, but the sparse excerpt provides little evidence about the article's\nactual depth.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Okay, I am the first to admit that I’m a bit manic with AI. When you are working on a problem that has endless possibilities, it is difficult to constrain yourself to a limited set of features.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 228,
+        "comments": 45
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france",
+    "title": "Quad9 pulled their DNS service from France",
+    "source": "Hacker News",
+    "publisher": "Quad9",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [],
+    "reason": "It illustrates internet governance, DNS filtering, privacy, and\nservice availability, but offers little practical value for a production .NET\ndeveloper.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Quad9 says it has withdrawn DNS resolution services from France after courts\nrequired it to block piracy-related domains. It argues recursive DNS blocking is ineffective,\nlegally imprecise, harmful to privacy, and risks broader internet fragmentation.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 367,
+        "comments": 220
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+    "title": "2035 came early",
+    "source": "Hacker News",
+    "publisher": "Farid Zakaria’s Blog",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-23T18:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Frontend"
+    ],
+    "reason": "This is a JavaScript and GUI experiment, outside the\nreader’s .NET, systems, and coding-agent interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "tl;dr trynix.dev boots GUI programs now. Try solitaire, GL gears, xeyes, a voice, the weather over curl, or Firefox. I remember watching the talk The Birth & Death of JavaScript by Gary Bernhardt and falling in love with the whimsical yet dreadfully serious unfolding of the story of how JavaScript will come to dominate all software. Others have noted the inevitability of JavaScript’s dominance, so perhaps it was not surprising that Atwood’s Law holds true. Atwood’s LawAny application that can be written in JavaScript, will eventually be written in JavaScript. — Jeff Atwood, 2009 I highly recommend watching the talk…",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 977,
+        "comments": 369
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html",
+    "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
+    "source": "Hacker News",
+    "publisher": "korben.info",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This concerns political opposition and Instagram account access,\noutside the reader's .NET, software engineering, and developer-tool interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 231,
+        "comments": 109
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://phoronix.com/review/amd-epyc-9006-7601",
+    "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
+    "source": "Hacker News",
+    "publisher": "phoronix.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Performance"
+    ],
+    "reason": "A measured server-CPU performance comparison may inform\ninfrastructure decisions for production .NET workloads, though it is not specifically about .NET.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 222,
+        "comments": 127
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+    "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+    "source": "Hacker News",
+    "publisher": "Governor Kathy Hochul",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This concerns consumer vehicle fees and has no meaningful connection\nto .NET, software engineering, or the reader's technology interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Governor Hochul signed a bill restricting motor vehicle manufacturers and dealers from charging consumers subscription fees after they purchase a vehicle.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 779,
+        "comments": 407
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://github.com/ItsNotRexed/Leonida/issues",
+    "title": "GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
+    "source": "Hacker News",
+    "publisher": "github.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "GitHub"
+    ],
+    "reason": "It concerns a game-development repository and takedown, but\ngame development is explicitly outside this reader’s interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 352,
+        "comments": 625
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://bored.com/",
+    "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
+    "source": "Hacker News",
+    "publisher": "Bored.com",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is general entertainment content about websites and games,\nunrelated to the reader’s professional interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Fun, interesting and cool websites to explore, free games and things to do when you are bored.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 331,
+        "comments": 66
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://github.com/zed-industries/gpui",
+    "title": "GPUI is getting its own repository",
+    "source": "Hacker News",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-25T03:41:09Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a Rust UI framework release, outside the reader’s .NET,\nsystems, and AI-tooling interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 - zed-industries/gpui",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-25T03:41:09Z",
+      "hn": {
+        "points": 381,
+        "comments": 139
       },
       "bluesky": null
     },
