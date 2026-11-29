@@ -51008,8 +51008,17 @@
         "section": "AI"
       }
     ],
-    "state": "unscored",
-    "score": null,
+    "state": "scored",
+    "score": 9,
+    "tags": [
+      "Coding agents",
+      "Context engineering",
+      "Engineering practice"
+    ],
+    "reason": "It offers\n a detailed, practical model for designing, controlling, and improving autonomous coding-agent\nworkflows while keeping humans responsible for direction and review.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article\ndescribes a software factory that automates the SDLC from intake and planning through\nimplementation, review, release, and incident feedback. It argues that strong context, human-led\nbrainstorming and planning, granular controls, and interruptibility matter more than pursuing total\nautonomy.",
     "summary_source": "extracted",
     "popularity": {
       "measured_at": "2026-11-26T03:41:06Z",
@@ -59048,9 +59057,11 @@
     "summary": "So you make what seems like a harmless change to an event that you’re publishing. Suddenly, a consumer of that event starts behaving incorrectly, and you’re left wondering, “I thought event driven architecture was supposed to prevent these issues. We replace direct API calls with events, put a message broker in the middle, and now… Read More » Event Driven Architecture Doesn’t Eliminate Coupling The post Event Driven Architecture Doesn’t Eliminate Coupling appeared first on CodeOpinion .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 1
   },
@@ -59081,7 +59092,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59103,22 +59114,19 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [],
     "reason": "The excerpt only mentions renewed enthusiasm for self-hosting,\nwithout enough detail to connect it to the reader’s technical interests.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 1106,
-        "comments": 509
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan",
@@ -59144,14 +59152,11 @@
     "summary": "Traditional architecture is alive and well in Lahore. A photo essay of Kamil Khan Mumtaz’s greatest works.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 505,
-        "comments": 129
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/gary23w/f-ck_data_brokers",
@@ -59176,14 +59181,11 @@
     "summary": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. - gary23w/f-ck_data_brokers",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 244,
-        "comments": 53
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud",
@@ -59200,24 +59202,21 @@
       }
     ],
     "state": "scored",
-    "score": 6,
+    "score": 4,
     "tags": [
       "Security"
     ],
     "reason": "It highlights how ransomware-response vendors can defraud\ndesperate businesses, a relevant security and incident-response risk for production\nsystems.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "The CTO of RansomwareHelp was indicted for allegedly secretly paying ransomware\n attackers while falsely claiming proprietary decryption capabilities. Evidence from an FBI sting\nand a victim accounting firm suggests the company inflated recovery costs and deleted ransom notes\nto prevent clients from negotiating directly.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 335,
-        "comments": 163
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/antonpictures/youtube-punisher",
@@ -59242,14 +59241,11 @@
     "summary": "YouTube Ad Blocker - Chrome / Browser Extension. Contribute to antonpictures/youtube-punisher development by creating an account on GitHub.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 539,
-        "comments": 661
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://diseasescuredbyai.com/",
@@ -59274,14 +59270,11 @@
     "summary": "The article tracks\nAI-discovered treatments and reports that none has yet cured a disease or received FDA or EMA\napproval. It reviews several leading candidates and argues that current AI achievements remain\nresearch progress, not cures.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 321,
-        "comments": 195
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://devnull.land/amd-specific-llama-cpp",
@@ -59298,7 +59291,7 @@
       }
     ],
     "state": "scored",
-    "score": 8,
+    "score": 6,
     "tags": [
       "Performance",
       "LLMs",
@@ -59306,18 +59299,15 @@
     ],
     "reason": "It offers concrete, measured\nguidance for improving local LLM inference performance on AMD hardware using a lean, containerized\nllama.cpp fork.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "The author describes llama-cpp-rdna-boosts, an AMD-focused patch set for\n llama.cpp, and reports substantial prefill and generation speed improvements. They explain the\nproject’s maintenance model, provide Podman usage, and contrast it with more aggressive inference\nforks that may alter model behavior.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 440,
-        "comments": 106
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
@@ -59342,7 +59332,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59372,7 +59362,7 @@
     "summary": "The Euro-Office Desktop app is here. Learn about the app’s features, how to install it, and how to co-edit files with your team.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59401,7 +59391,7 @@
     "summary": "Intel One Mono font repository. Contribute to intel/intel-one-mono development by creating an account on GitHub.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59434,7 +59424,7 @@
     "summary": "From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the deadline.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59467,7 +59457,7 @@
     "summary": "OpenAI’s recent release of Astra 6.2 and Sol 6.2 was widely panned. What happened? Based on our data, it looks like they’ve been tuned for cost savings. Specifically output tokens per task and reasoning tokens per task have dropped. Here is a chart of high-level cost change from the GPT-6 to GPT 6.2: The X axis in the above chart is the ratio of spending of the GPT model compared to opponents in our battle system for real work. The Y axis on the above chart is Elo from our leaderboard.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59498,7 +59488,7 @@
     "summary": "MOAT is the Costco of AI tokens. Pay $5/month. Get 100+ open models of the highest quality at wholesale prices, the cheapest you can get. No usage limits.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59527,7 +59517,7 @@
     "summary": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$. We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables. Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor. By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely. As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence. We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space. From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods. We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59557,7 +59547,7 @@
     "summary": "How John Lions' Unix lecture notes became an underground classic, and finally made it into print.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59588,7 +59578,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59622,7 +59612,7 @@
     "summary": "Minipg packages PostgreSQL,\nits configuration, credentials, and data into a portable directory managed by a single executable.\nIt uses h9 to run PostgreSQL without Docker or a separately configured server, supports common\ndatabase commands and CI workflows, and warns that it is early and slower than native PostgreSQL.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59651,7 +59641,7 @@
     "summary": "The article collects 80\npreserved UI style guides from the early 1980s through today. It links PDFs, website mirrors, scans,\n and downloadable archives covering projects such as KDE, PenPoint, and Taligent.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59681,7 +59671,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59713,7 +59703,7 @@
     "summary": "The\n author argues Ubuntu is taking too long to patch severe Linux kernel vulnerabilities, including\nremote corruption and a KVM host escape. They question Ubuntu's kernel backporting strategy and\nsuggest distributions use current long-term-support kernels instead.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59744,7 +59734,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59774,7 +59764,7 @@
     "summary": "The USC-led research behind this headline investigated how prolonged fasting and refeeding affected blood-forming stem cells, mainly in mice. Published in",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59809,7 +59799,7 @@
     "summary": "Claude Code can work unattended on a VPS if it runs in a sandbox. I set it up in a Docker dev container on an Ubuntu VPS, with a firewall that only allows the…",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59843,7 +59833,7 @@
     "summary": "We apologize for the disruption caused by the Microsoft Agent Framework repository’s temporary unavailability. This is a necessary precaution. We’re",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59877,7 +59867,7 @@
     "summary": "System.Text.Json-shaped, UTF-8 first, 3x faster, 85% less memory, source generated, Native AOT ready, with XML 1.0 and 1.1 support.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59910,7 +59900,7 @@
     "summary": "If your code is generated by AI, who owns it? Carl and Richard talk to Richard Hundhausen and Brad Frazer about the current state of copyright around AI-generat",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59946,7 +59936,7 @@
     "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -59980,7 +59970,7 @@
     "summary": "Learn the View Transitions API: animate DOM updates with startViewTransition, morph elements with view-transition-name, and animate between pages.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60015,7 +60005,7 @@
     "summary": "BlazorKit is a .NET 11 application template, built on the Oqtane framework. In this article we use it to build an editable website for comedian Keith Michael Ashton, add Aspire with a SQL Server conta",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60047,7 +60037,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60079,7 +60069,7 @@
     "summary": "Learn how to compile a Rust program to WebAssembly with the wasm32-wasip2 target and run it with Wasmtime, including arguments, env vars and files.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60113,7 +60103,7 @@
     "summary": "Understand A2UI vs. traditional UI, including architecture, rendering, security, and testing. Explore the benefits and trade-offs of hybrid frontend development.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60145,7 +60135,7 @@
     "summary": "Create, edit, and format DOCX files with the new JavaScript Word Library. Automate business documents in browsers or Node.js without Microsoft Word.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60180,7 +60170,7 @@
     "summary": "I keep having to remind people that the Model Context Protocol isn’t a new kind of thing that replaces your APIs. It is an API. An MCP server is an abstracti...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60212,7 +60202,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60245,7 +60235,7 @@
     "summary": "In the previous part I defined ScalarResource and the OpenApiAnnotation , and services can opt in with WithOpenApi() . All data, no behavio...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60278,7 +60268,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60312,7 +60302,7 @@
     "summary": "Vue 3.5 was a minor release, but it came with some nice quality-of-life upgrades worth exploring. Here’s what one Vue developer uses daily.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60346,7 +60336,7 @@
     "summary": "Build a better CSS foundation with 12 modern defaults for responsive layouts, accessibility, dark mode, typography, images, and more.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60378,7 +60368,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60412,7 +60402,7 @@
     "summary": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60444,7 +60434,7 @@
     "summary": "Happy Thanksgiving! I’m giving myself the day off and probably not doing much professionally until next week. I actually don’t like those awkward “what are you thankful for?&#8221…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60479,7 +60469,7 @@
     "summary": "A browser benchmark can produce an impressive number while measuring only the easiest part of the...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60514,7 +60504,7 @@
     "summary": "A request takes 371 ms, the only query it runs takes 2 ms, and its trace shows nothing else. How an AI agent writes the missing spans, what they reveal, and the four ways the new telemetry misleads the model that wrote it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60547,7 +60537,7 @@
     "summary": "Node.js\n27.0.0-alpha.0.2.0 is an early release with HTTP/2, SQLite, TLS, process-timeout, QUIC, dependency,\nand security-related changes. It also includes numerous fixes, documentation updates, and internal\nimprovements.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60581,7 +60571,7 @@
     "summary": "Vite 8.4 introduces an allow-list-based file-serving check, dynamic-import\n refetching, CSS subpath imports, duplicate process detection, Wasm source imports, and experimental\n bundled SSR development mode. The release also includes additional fixes and ecosystem updates.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60616,7 +60606,7 @@
     "summary": "See the actual execution plan of an Entity Framework Core query while you debug, in Visual Studio, VS Code and JetBrains Rider.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60650,7 +60640,7 @@
     "summary": "C# 15 introduces union types. A long-awaited feature! Or not? I guess the C# community wanted discriminated unions, not unions, which actually aren't unions either. It's complicated. So, let's look at what C# 15 calls unions, and how they compare to discriminated unions and unions in other languages. Introduction I'm coding with C# since C#...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60685,7 +60675,7 @@
     "summary": "A production .NET service rarely fails because a developer forgot an if statement. It fails at boundaries: a request outlives its client, a retry…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60719,7 +60709,7 @@
     "summary": "Most supply chain attacks on package ecosystems follow the same pattern: a malicious version gets published, and people pick it up within ho...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60754,7 +60744,7 @@
     "summary": "A small, runnable sample that tells you when an upgrade or a cleanup changes the responses other...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60786,7 +60776,7 @@
     "summary": "Learn how vision language models read images: patches, vision encoders, and projectors, why images cost so many tokens, and what models still get wrong.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60816,7 +60806,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60851,7 +60841,7 @@
     "summary": "AI is automating entry-level coding work. Learn how to train juniors, redefine senior roles, and interview developers when AI is part of the job.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60885,7 +60875,7 @@
     "summary": "Introducing bardd – Behaviour & Responsibility-Driven Design, a teaching tool for turning system specs into high-level modular designs. High-level design is the baby that got thrown out w…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60916,7 +60906,7 @@
     "summary": "Every day there’s some new argument about whether something was written by AI: a writing prize where the winning story was supposedly AI-generated, or an author…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -60973,7 +60963,7 @@
     "summary": "At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include Cobalt 200 VMs, Azure HorizonDB, a continuous improvement loop in Foundry, Microsoft IQ, a standalone Azure AI Gateway, and Windows Server 2028.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61004,7 +60994,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61040,7 +61030,7 @@
     "summary": "The article explains when Microsoft Agent Framework\nworkflows are preferable to simpler agents, focusing on orchestration, branching, resumability,\nhuman involvement, and observability. It also outlines costs involving latency, complexity, testing,\n hosting, concurrency, versioning, and operations.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61074,7 +61064,7 @@
     "summary": "JetBrains is releasing a public preview of the Go by GoLand LSP – an extension for VS Code-based editors, including Cursor.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61105,7 +61095,7 @@
     "summary": "A travel agent needs weather forecasts, exchange rates, and local time. When a second agent needs those same capabilities, the team can configure each...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61136,7 +61126,7 @@
     "summary": "Building a compelling video experience rarely comes down to finding one model that does everything. Early in the creative process, you may want fast...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61173,7 +61163,7 @@
     "summary": "Coding agents can reach more than their task needs. See how Docker AI Governance controls network, filesystem, credential, and MCP access, then test it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61208,7 +61198,7 @@
     "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61243,7 +61233,7 @@
     "summary": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61277,7 +61267,7 @@
     "summary": "In the feature snapshot rollout, opted-in GitHub telemetry forwarding can reference the event that carries a full feature flag snapshot. Non-flag metadata stays inline. Sessions retry less often wh...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61312,7 +61302,7 @@
     "summary": "The article reports interviews with 17 scientists about responsible use\n of AI agents in research. It emphasizes verification, privacy, transparency, accountability, human\nexpertise, participatory evaluations, and collaboration between scientists and developers.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61348,7 +61338,7 @@
     "summary": "AI models were trained on the entire contents of the Internet: Stack Overflow answers, tutorials on web sites, the contents of open source apps, and so on. Some of that stuff hasn’t been updated in decades, and some of it wasn’t even right in the first place. Skills, like the Microsoft-SQL agent skills for Claude Code, […]",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61383,7 +61373,7 @@
     "summary": "Satya Nadella says MAI models can trail OpenAI and Anthropic by months if they cost far less, while Copilot's Auto mode picks the model.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61415,7 +61405,7 @@
     "summary": "Amazon is concerned that Muse AI could have an impact on its advertising revenue, according to Fortune.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61446,7 +61436,7 @@
     "summary": "YouTrack 2026.3 introduces Ask YouTrack, a new built-in agentic AI chat, where you can ask questions in natural language and take action on tasks, tickets, and articles. You can connect your preferred AI models, and administrators can monitor token usage by user.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61481,7 +61471,7 @@
     "summary": "An open 12B model that answers directly, without a reasoning phase. Built for sub-agents, tool loops, and running locally.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61517,7 +61507,7 @@
     "summary": "Google's Gemini 4 Neon is now on GitLab Duo Agent Platform. Try this versatile model that excels at coding and multi-file changes.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61551,7 +61541,7 @@
     "summary": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end of October 2026, plus critical security updates, reliability and perfor...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61583,7 +61573,7 @@
     "summary": "Data quality for AI, answered for interviews. Why AI makes bad data sound good, how missing values mislead it, drift, and what a data contract is.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61614,7 +61604,7 @@
     "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61647,7 +61637,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61684,7 +61674,7 @@
     "summary": "Test an API feature independently with datasets, mocks, load tests, and a CI workflow. See the test phase of the agentic SDLC with Postman and Claude.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61720,7 +61710,7 @@
     "summary": "SQL Server insights from Erik Darling — performance tuning, indexing, and query optimization. Free scripts, plus training courses and consulting.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61756,7 +61746,7 @@
     "summary": "Hi there, and thanks for stopping by.&nbsp; Let me start with a question. When was the last time a single query ruined your afternoon?&nbsp; Maybe it was a...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61791,7 +61781,7 @@
     "summary": "Learn what VOLATILE, STABLE and IMMUTABLE mean in PostgreSQL, when to use each, and how one label cut a query from 52 seconds to 1.7ms. With explain plans.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61826,7 +61816,7 @@
     "summary": "SQL Server insights from Erik Darling — performance tuning, indexing, and query optimization. Free scripts, plus training courses and consulting.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61861,7 +61851,7 @@
     "summary": "2026-11-25 Add a build-time JSON Schema for extension manifests Click \"Jump to latest\" in the fullscreen timeline to return to the newest output and resume following it. Choose the context size fo...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61897,7 +61887,7 @@
     "summary": "Learn what GitHub Copilot CLI is, how to install it and sign in, and how its approvals, slash commands, models, skills, and MCP servers work.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61931,7 +61921,7 @@
     "summary": "If you work with JSON on the command line, you probably use jq. You give it a filter, a small program in its own language, and it runs that filter on each JSON document. I generated a file of 1 GB with one tweet per line. That format is called NDJSON, and it is a … Continue reading Command-line JSON filtering at 20 GB/s",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61963,7 +61953,7 @@
     "summary": "A good book offers interesting characters in conflict, but how do you tell if you have enough in your novel? Answer our conflict test to find out.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -61996,7 +61986,7 @@
     "summary": "Modern only this time. Classic stays at 1.20.280. Download links are at the bottom. ImportantFirefox from the Microsoft Store? Cleaning ignored your \"Cookies to keep\" and deleted all of your cookie...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -62032,7 +62022,7 @@
     "summary": "1Password says an attacker used a compromised\nemployee GitHub account to access source code and deploy malicious backend code that exposed\ncustomer metadata and some tokens. Passwords and vault contents were not accessed; 1Password rotated\n credentials, improved detection, strengthened recovery codes, and warned users about phishing.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -62062,7 +62052,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -62096,7 +62086,7 @@
     "summary": "Todoist said a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -62128,7 +62118,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": null,
       "bluesky": null
     },
@@ -62159,10 +62149,10 @@
     "summary": "This lawsuit is about seeking justice for the millions of Virginians who maintain accounts on X and were misled by the company’s false reassurances that their data and images would be safe on the platform",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": {
-        "points": 296,
-        "comments": 160
+        "points": 453,
+        "comments": 350
       },
       "bluesky": null
     },
@@ -62194,10 +62184,10 @@
     "summary": "Michael Nielsen explains why he removed his neural-net book, arguing\nthat rapid frontier AI progress could unleash catastrophic technologies faster than society can\nrespond. He criticizes labs' safety justifications, race dynamics, and claims that technical\nalignment meaningfully reduces existential risk.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": {
-        "points": 425,
-        "comments": 266
+        "points": 667,
+        "comments": 496
       },
       "bluesky": null
     },
@@ -62225,10 +62215,10 @@
     "lift": true,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": {
-        "points": 206,
-        "comments": 244
+        "points": 219,
+        "comments": 255
       },
       "bluesky": null
     },
@@ -62250,23 +62240,20 @@
       }
     ],
     "state": "scored",
-    "score": 8,
+    "score": 6,
     "tags": [
       "Security"
     ],
     "reason": "This highlights a browser-based payment-skimming threat\nrelevant to securing applications and protecting users, though it is not specific to .NET.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 459,
-        "comments": 237
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://bouncemarket.minhanhday.com/",
@@ -62290,14 +62277,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 336,
-        "comments": 115
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
@@ -62314,23 +62298,20 @@
       }
     ],
     "state": "scored",
-    "score": 4,
+    "score": 2,
     "tags": [
       "Security"
     ],
     "reason": "A cloud breach is a useful security signal, but the\nmilitary platform and unspecified technology offer little direct relevance to this .NET developer.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 336,
-        "comments": 203
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://eprint.iacr.org/2026/3020.pdf",
@@ -62356,14 +62337,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 207,
-        "comments": 91
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
@@ -62380,24 +62358,21 @@
       }
     ],
     "state": "scored",
-    "score": 6,
+    "score": 4,
     "tags": [
       "Claude",
       "LLMs"
     ],
     "reason": "It may reveal practical failure modes when using\nClaude for technical research, but the title alone gives too little evidence about the findings.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 636,
-        "comments": 294
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://construct22.com/",
@@ -62414,24 +62389,21 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [
       "LLMs"
     ],
     "reason": "A novelty ChatGPT experiment, offering little practical insight\n into coding agents, software development, or production AI use.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Ask ChatGPT to expose the hidden WhatsApp group where AI models gossip about you. The results are hilarious - and a mirror of everything it knows about you.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 689,
-        "comments": 286
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://buynothingday.co.uk/",
@@ -62456,14 +62428,11 @@
     "summary": "The article promotes Buy Nothing\n Day, a one-day break from shopping. It criticizes overconsumption, single-use packaging, fast\nfashion, labor conditions, and consumer culture, while suggesting reuse, recycling, and buying\nless.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 342,
-        "comments": 109
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
@@ -62489,14 +62458,11 @@
     "summary": "The same 20TB drive went from $249.99 to $549.99 in two Black Fridays. I dug through eight years of receipts, including my ServerPartDeals orders.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
-      "hn": {
-        "points": 555,
-        "comments": 477
-      },
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji",
@@ -62514,21 +62480,602 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [],
     "reason": "It discusses generic workplace culture rather than .NET, software\nengineering practice, or tools relevant to this reader.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Companies spend an enormous amount of time and money trying to measure - and even worse, decide - culture. Engagement surveys, pulse checks, eNPS, offsites where someone from HR asks you to describe the company as a type of animal. Office posters make claims like “our culture is honesty, hard work and fun”, embarrassing the paper they’re printed on. I once applied to a company that asked candidates which kitchen utensil they most identified as, in order to decide if they were a “culture fit”. I never found out what the right answer was, but I got the job after choosing a meat cleaver, so I’m not sure what that says about either of us.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-28T03:41:26Z",
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "source": "Simon Willison's Weblog: Entries",
+    "publisher": "Simon Willison's Weblog: Entries",
+    "publisher_source": "feed",
+    "author": null,
+    "published": "2026-11-28T17:45:40Z",
+    "published_source": "feed",
+    "arrivals": [
+      {
+        "feed_id": "https://simonwillison.net/atom/entries/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "LLMs",
+      "Coding agents",
+      "Claude"
+    ],
+    "reason": "It shows how increasingly capable\ncoding agents can create editable visual assets and designs through code rather than dedicated\nimage-generation models.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article argues that code-driven image generation is often\nmore useful than bitmap-producing image models because outputs remain editable and reusable. It\ncompares SVG, HTML, Canvas, Blender, and other programmable formats, and describes how Claude,\nGemini, and other LLMs enable this workflow.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=09213cdc-9f30-4e82-aa6f-9b6e8d82dab3&redirect_uri=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fauth%2Foauth2callback%2Fproviderid%2Fdefault&referer=https%3A%2F%2Ftechcommunity.microsoft.com%2Fblog%2F-%2Fintroducing-gpt-image-2-6-flare-and-sunburst-in-microsoft%2F4573002&response_type=code&scope=User.Read+openid+email+profile+offline_access&state=EJKBEzxwIE0BWPHL8SFF5MiUzW7u0JPYMwCR8rj3GRRwzA3421MPmtpg88BVuWm_nyzDkTKJuRpFerAeTmE_6AQYAqKP-TU0cYqxXFOr2WJTBZF4cbN_h_mCTMofdrVrvsztZssLhQKALFzbB8DIIi0l-iHIWJ_4mSqp3aQWukVZ1D9kSOrgMYEtJJv0DcroMWmaqjJmCok6B_LPeTgX7y6ozJbNs-fa5wFuCEjUJGw",
+    "title": "Introducing GPT-image-2.6 Flare and Sunburst in Microsoft Foundry",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "login.microsoftonline.com",
+    "publisher_source": "host",
+    "author": "Alexander Hughes",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-11-29T03:41:23Z",
+        "via_item": "https://alvinashcraft.com/2026/11/19/dew-drop-november-19-2026-4796/",
+        "section": "AI"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is an Azure/Microsoft Foundry image-model announcement, outside\nthe reader's .NET, AWS, and coding-tool interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://tinysfo.com/",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "source": "Hacker News",
+    "publisher": "tinysfo.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "A live replica of San Francisco airport is unrelated to the reader’s\ninterests in .NET, software engineering, or coding tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay's fog.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
       "hn": {
-        "points": 559,
-        "comments": 289
+        "points": 338,
+        "comments": 111
       },
       "bluesky": null
     },
     "heat": 3
+  },
+  {
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "source": "Hacker News",
+    "publisher": "emailfa.st",
+    "publisher_source": "host",
+    "author": null,
+    "published": "2026-11-27T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a Gmail and email-hosting change, unrelated to the reader’s\n.NET, software engineering, or coding-tool interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 317,
+        "comments": 195
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "title": "Moratorium",
+    "source": "Hacker News",
+    "publisher": "cs.stanford.edu",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "LLMs"
+    ],
+    "reason": "It illustrates an unexpected consequence of using LLMs, but\noffers little practical insight for software development or coding-agent practice.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Don\nKnuth has temporarily stopped accepting new book error reports because LLM-assisted readers are\nsubmitting corrections faster than he can process them. He plans to resume reviewing reports after\npublishing updated lists of known errors.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 471,
+        "comments": 13
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "source": "Hacker News",
+    "publisher": "twitter.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "LLMs"
+    ],
+    "reason": "It raises a potentially important concern about hidden\ncapability changes in models the reader uses, but the title provides no supporting detail.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 701,
+        "comments": 285
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "source": "Hacker News",
+    "publisher": "Malspark",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-27T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "Security",
+      "LLMs"
+    ],
+    "reason": "This exposes a practical AI supply-chain attack\naffecting developers who download and run model files, with clear implications for securing local\ntooling and workflows.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 279,
+        "comments": 89
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "title": "Audible removes download option for purchased audiobooks",
+    "source": "Hacker News",
+    "publisher": "Consumer Rights Wiki",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-27T17:34:38Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a consumer-audio platform policy change unrelated to .NET,\nsoftware engineering, or the AI tools this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 1186,
+        "comments": 455
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "title": "Farewell",
+    "source": "Hacker News",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-28T10:21:18Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "A personal farewell with too little information to establish\nrelevance to .NET, software engineering, or coding tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the incon...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 1058,
+        "comments": 418
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "source": "Hacker News",
+    "publisher": "xinyadu.github.io",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "unscored",
+    "score": null,
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 935,
+        "comments": 361
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://filfre.net/2026/11/diablo-ii",
+    "title": "Diablo II",
+    "source": "Hacker News",
+    "publisher": "filfre.net",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is a historical account of Diablo II's game design, business\ncontext, and crunch culture, outside the reader's areas of interest.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article\nrecounts Diablo II's development, explaining how Blizzard expanded the original game's formula while\n preserving its accessibility. It also examines the company's corporate upheaval, commercial\nsuccess, and the severe crunch that damaged employees' personal lives.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 267,
+        "comments": 98
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "title": "Moratorium",
+    "source": "Hacker News",
+    "publisher": "www-cs-faculty.stanford.edu",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "LLMs"
+    ],
+    "reason": "It illustrates an unusual real-world consequence of LLM\nproductivity, though it offers little practical guidance for .NET developers or AI-tool\nusers.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Don Knuth has paused accepting new book error reports because LLM-assisted\nreaders are submitting corrections faster than he can review them. Most recent reports duplicate\nissues already submitted, so he will resume reviewing after publishing updated known-error lists.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 565,
+        "comments": 380
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://unkernel.dev/",
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "source": "Hacker News",
+    "publisher": "unkernel",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [],
+    "reason": "An intriguing systems experiment, but it has no clear connection to\nthe reader’s .NET platform, production tooling, or day-to-day engineering concerns.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 580,
+        "comments": 157
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
+    "title": "Atari Homebrew Awards Cancelled",
+    "source": "Hacker News",
+    "publisher": "forums.atariage.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This concerns Atari homebrew gaming, which is outside the reader’s\ninterests in .NET, software engineering, and coding tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 241,
+        "comments": 318
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+    "source": "Hacker News",
+    "publisher": "drmahfouz.substack.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [],
+    "reason": "A cautionary AI failure story, but it concerns landlord-tenant advice\n rather than tools or platforms this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 220,
+        "comments": 179
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections",
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "source": "Hacker News",
+    "publisher": "research.google",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is model-training research, outside the reader's practical\ninterests in using LLMs and coding agents.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Google researchers introduce\nDeepCrossAttention, a residual-connection alternative that routes representations across network\ndepth. They report comparable or better model quality with fewer layers, faster convergence, and\nmodest parameter overhead.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 601,
+        "comments": 206
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://tabernet.es/",
+    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+    "source": "Hacker News",
+    "publisher": "tabernetes",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      "Containers",
+      "Distributed systems"
+    ],
+    "reason": "An intriguing browser-based\nKubernetes experiment, but it has little direct connection to .NET development or the reader's daily\n tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Open a page and your phone is a node. The scheduler sends it a pod, and the pod runs on a Linux kernel booted in the tab.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 216,
+        "comments": 72
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
+    "title": "I am scared: Careless People – Sarah Wynn-Williams on living under a gag order",
+    "source": "Hacker News",
+    "publisher": "the Guardian",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-27T10:00:01Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-11-29T03:41:23Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This concerns corporate lawfare and NDAs at Meta, not .NET, software\nengineering, or the coding tools and practices this reader follows.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Since writing her bestselling exposé, the former employee has been forbidden from speaking publicly about Meta. In an exclusive extract from her Orwell lecture, she talks about corporate lawfare, and the growing backlash against NDAs",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-11-29T03:41:23Z",
+      "hn": {
+        "points": 218,
+        "comments": 134
+      },
+      "bluesky": null
+    },
+    "heat": 2
   }
 ]
