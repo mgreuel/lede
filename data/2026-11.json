@@ -34214,6 +34214,12 @@
         "seen_at": "2026-11-17T03:41:26Z",
         "via_item": "https://alvinashcraft.com/2026/11/16/dew-drop-november-16-2026-4793/",
         "section": "AI"
+      },
+      {
+        "feed_id": "https://www.frankysnotes.com/feeds/posts/default?alt=rss",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://www.frankysnotes.com/2026/11/reading-notes-724.html",
+        "section": "AI"
       }
     ],
     "state": "scored",
@@ -34645,6 +34651,12 @@
         "seen_at": "2026-11-17T03:41:26Z",
         "via_item": "https://alvinashcraft.com/2026/11/16/dew-drop-november-16-2026-4793/",
         "section": "Database"
+      },
+      {
+        "feed_id": "https://www.frankysnotes.com/feeds/posts/default?alt=rss",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://www.frankysnotes.com/2026/11/reading-notes-724.html",
+        "section": "Databases"
       }
     ],
     "state": "scored",
@@ -45679,6 +45691,12 @@
         "seen_at": "2026-11-24T03:41:07Z",
         "via_item": "https://alvinashcraft.com/2026/11/23/dew-drop-november-23-2026-4798/",
         "section": "Top Links"
+      },
+      {
+        "feed_id": "https://www.frankysnotes.com/feeds/posts/default?alt=rss",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://www.frankysnotes.com/2026/11/reading-notes-724.html",
+        "section": "AI"
       }
     ],
     "state": "vetoed",
@@ -49183,6 +49201,12 @@
         "seen_at": "2026-11-24T03:41:07Z",
         "via_item": "https://alvinashcraft.com/2026/11/23/dew-drop-november-23-2026-4798/",
         "section": "Top Links"
+      },
+      {
+        "feed_id": "https://www.frankysnotes.com/feeds/posts/default?alt=rss",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://www.frankysnotes.com/2026/11/reading-notes-724.html",
+        "section": "AI"
       }
     ],
     "state": "scored",
@@ -49217,6 +49241,12 @@
         "seen_at": "2026-11-24T03:41:07Z",
         "via_item": "https://alvinashcraft.com/2026/11/23/dew-drop-november-23-2026-4798/",
         "section": "Top Links"
+      },
+      {
+        "feed_id": "https://www.frankysnotes.com/feeds/posts/default?alt=rss",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://www.frankysnotes.com/2026/11/reading-notes-724.html",
+        "section": "DevOps"
       }
     ],
     "state": "vetoed",
@@ -50840,6 +50870,12 @@
         "feed_id": "https://www.alvinashcraft.com/feed.xml",
         "seen_at": "2026-11-24T03:41:07Z",
         "via_item": "https://alvinashcraft.com/2026/11/23/dew-drop-november-23-2026-4798/",
+        "section": "AI"
+      },
+      {
+        "feed_id": "https://www.frankysnotes.com/feeds/posts/default?alt=rss",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://www.frankysnotes.com/2026/11/reading-notes-724.html",
         "section": "AI"
       }
     ],
@@ -59783,6 +59819,12 @@
       {
         "feed_id": "https://milanjovanovic.tech/rss/feed.xml",
         "seen_at": "2026-11-28T03:41:26Z"
+      },
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://alvinashcraft.com/2026/11/30/dew-drop-november-30-2026-4802/",
+        "section": "AI"
       }
     ],
     "state": "scored",
@@ -60556,6 +60598,12 @@
         "feed_id": "https://www.alvinashcraft.com/feed.xml",
         "seen_at": "2026-11-28T03:41:26Z",
         "via_item": "https://alvinashcraft.com/2026/11/27/dew-drop-november-27-2026-4801/",
+        "section": "Web and Cloud Development"
+      },
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-12-01T03:41:35Z",
+        "via_item": "https://alvinashcraft.com/2026/11/30/dew-drop-november-30-2026-4802/",
         "section": "Web and Cloud Development"
       }
     ],
@@ -62513,11 +62561,13 @@
     "summary": "The article argues that code-driven image generation is often\nmore useful than bitmap-producing image models because outputs remain editable and reusable. It\ncompares SVG, HTML, Canvas, Blender, and other programmable formats, and describes how Claude,\nGemini, and other LLMs enable this workflow.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 164
+      }
     },
-    "heat": 0
+    "heat": 2
   },
   {
     "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=09213cdc-9f30-4e82-aa6f-9b6e8d82dab3&redirect_uri=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fauth%2Foauth2callback%2Fproviderid%2Fdefault&referer=https%3A%2F%2Ftechcommunity.microsoft.com%2Fblog%2F-%2Fintroducing-gpt-image-2-6-flare-and-sunburst-in-microsoft%2F4573002&response_type=code&scope=User.Read+openid+email+profile+offline_access&state=EJKBEzxwIE0BWPHL8SFF5MiUzW7u0JPYMwCR8rj3GRRwzA3421MPmtpg88BVuWm_nyzDkTKJuRpFerAeTmE_6AQYAqKP-TU0cYqxXFOr2WJTBZF4cbN_h_mCTMofdrVrvsztZssLhQKALFzbB8DIIi0l-iHIWJ_4mSqp3aQWukVZ1D9kSOrgMYEtJJv0DcroMWmaqjJmCok6B_LPeTgX7y6ozJbNs-fa5wFuCEjUJGw",
@@ -62543,7 +62593,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62572,14 +62622,11 @@
     "summary": "A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay's fog.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 590,
-        "comments": 177
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
@@ -62605,14 +62652,11 @@
     "summary": "Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 569,
-        "comments": 307
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://cs.stanford.edu/~knuth/moratorium.html",
@@ -62639,7 +62683,7 @@
     "summary": "Don\nKnuth has temporarily stopped accepting new book error reports because LLM-assisted readers are\nsubmitting corrections faster than he can process them. He plans to resume reviewing reports after\npublishing updated lists of known errors.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62669,7 +62713,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62702,7 +62746,7 @@
     "summary": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62732,7 +62776,7 @@
     "summary": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62762,7 +62806,7 @@
     "summary": "Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the incon...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62795,7 +62839,7 @@
     "lift": false,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62824,7 +62868,7 @@
     "summary": "The article\nrecounts Diablo II's development, explaining how Blizzard expanded the original game's formula while\n preserving its accessibility. It also examines the company's corporate upheaval, commercial\nsuccess, and the severe crunch that damaged employees' personal lives.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62855,7 +62899,7 @@
     "summary": "Don Knuth has paused accepting new book error reports because LLM-assisted\nreaders are submitting corrections faster than he can review them. Most recent reports duplicate\nissues already submitted, so he will resume reviewing after publishing updated known-error lists.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62883,7 +62927,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62911,7 +62955,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62939,7 +62983,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -62968,7 +63012,7 @@
     "summary": "Google researchers introduce\nDeepCrossAttention, a residual-connection alternative that routes representations across network\ndepth. They report comparable or better model quality with fewer layers, faster convergence, and\nmodest parameter overhead.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -63000,7 +63044,7 @@
     "summary": "Open a page and your phone is a node. The scheduler sends it a pod, and the pod runs on a Linux kernel booted in the tab.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -63030,7 +63074,7 @@
     "summary": "Since writing her bestselling exposé, the former employee has been forbidden from speaking publicly about Meta. In an exclusive extract from her Orwell lecture, she talks about corporate lawfare, and the growing backlash against NDAs",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -63066,7 +63110,7 @@
     "summary": "OpenCode v2.4.3 introduces desktop\nautomations, new themes, improved model and agent configuration, MCP skill approvals, Code Mode\nagents, and native Windows workers. It also delivers broad fixes across the CLI, TUI, desktop app,\nSDK, extensions, OAuth, attachments, and provider integrations.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -63096,7 +63140,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": null,
       "bluesky": null
     },
@@ -63125,14 +63169,14 @@
     "summary": "The article describes a possible\n dwarf planet discovered using Rubin Observatory data and archival telescope images. A Claude model\nhelped identify an orbit-code bug, enabling researchers to confirm a 12-year observational track.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
+      "measured_at": "2026-12-01T03:41:35Z",
       "hn": {
-        "points": 202,
-        "comments": 92
+        "points": 521,
+        "comments": 194
       },
       "bluesky": null
     },
-    "heat": 2
+    "heat": 3
   },
   {
     "url": "https://bannedfromgoogle.com/",
@@ -63149,24 +63193,21 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [
       "Identity and auth"
     ],
     "reason": "It covers migrating away from Google sign-in and\nrelated dependencies, but offers little relevant guidance for production .NET systems.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 340,
-        "comments": 156
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
@@ -63193,14 +63234,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 285,
-        "comments": 179
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -63217,23 +63255,20 @@
       }
     ],
     "state": "scored",
-    "score": 4,
+    "score": 2,
     "tags": [
       "Security"
     ],
     "reason": "Theoretical cryptanalysis touches security, but the title\nalone offers little practical relevance to production .NET development or daily coding tools.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 291,
-        "comments": 231
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
@@ -63251,22 +63286,19 @@
       }
     ],
     "state": "scored",
-    "score": 3,
+    "score": 1,
     "tags": [],
     "reason": "NIS2 compliance for a European email service is outside this reader's\n core interests in .NET, software engineering, and coding tools.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "For the past few days, I've been building €1, fully European email inboxes for Magic Pages customers. It works. I can't sell it, because NIS2 would make me register it in 25 countries.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 705,
-        "comments": 328
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
@@ -63292,14 +63324,11 @@
     "summary": "Four federal cases this year trace shell companies and false paperwork moving hundreds of millions in Nvidia chips to China.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 251,
-        "comments": 104
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://expressvpn.com/research/2billion-credentials-exposed",
@@ -63327,14 +63356,11 @@
     "summary": "Nearly 2 billion credentials, including passwords, session tokens, cookies, and email logins, were exposed in an unsecured database discovered by researcher Jeremiah Fowler.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 205,
-        "comments": 101
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://arxiv.org/abs/2611.27425",
@@ -63361,14 +63387,11 @@
     "summary": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to backdoor VLMs without any optimization or training methods. The agents inspect the model weights, apply targeted edits, and co-design an imperceptible visual trigger that activates the backdoor. We then study the agents' strategies and present a thorough evaluation of the trojaned models on various benchmark datasets. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Perhaps most consequentially, we show that injecting backdoors in a training-free manner is possible by simply, \"asking an agent to do it\".",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 202,
-        "comments": 69
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://bencane.com/posts/2026-11-25-failover-often",
@@ -63386,25 +63409,22 @@
       }
     ],
     "state": "scored",
-    "score": 8,
+    "score": 6,
     "tags": [
       "Distributed systems",
       "Engineering practice"
     ],
     "reason": "Practical failover\nexercises reveal hidden resilience and operational weaknesses, though the brief evidence limits\nconfidence in the article's depth.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 324,
-        "comments": 83
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
@@ -63430,14 +63450,11 @@
     "summary": "Several book authors have filed an amended complaint accusing NVIDIA of seeding pirated books via BitTorrent, after downloading them from shadow libraries including Anna's Archive and LibGen. The chip giant allegedly also shared pirated books with business partners, including Adobe. According to the authors, NVIDIA took some steps to limit seeding, but didn't completely prevent it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 316,
-        "comments": 85
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -63454,23 +63471,20 @@
       }
     ],
     "state": "scored",
-    "score": 4,
+    "score": 2,
     "tags": [
       "LLMs"
     ],
     "reason": "It concerns an AI product's account enforcement, but Google\nGemini is outside the reader's primary tools and the title provides little evidence.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 562,
-        "comments": 365
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code",
@@ -63488,25 +63502,22 @@
       }
     ],
     "state": "scored",
-    "score": 6,
+    "score": 4,
     "tags": [
       "Security",
       "Identity and auth"
     ],
     "reason": "It offers a practical\nanti-impersonation measure, but focuses on family scams rather than engineering systems or developer\n tooling.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "\"Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx\" Despite not being a parent, a surprising number of my imaginary children have suffered phone-related calamities recently. If you're unfamiliar with the scam, that's not my child. It's someone enslaved in a call-centre who will impersonate a relative and gradually extract your money, banking details, or personal…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 357,
-        "comments": 123
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/abedegno/borland-reborn",
@@ -63531,14 +63542,11 @@
     "summary": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE. - abedegno/borland-reborn",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 205,
-        "comments": 80
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
@@ -63556,25 +63564,22 @@
       }
     ],
     "state": "scored",
-    "score": 7,
+    "score": 5,
     "tags": [
       "Coding agents",
       "Releases"
     ],
     "reason": "It reports a quota regression in a\ncoding-agent CLI, useful to practitioners but limited by the sparse evidence and narrow product\nscope.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 617,
-        "comments": 299
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
@@ -63598,14 +63603,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 438,
-        "comments": 423
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://telecom.csail.mit.edu/judy-sammel.html",
@@ -63629,14 +63631,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 201,
-        "comments": 90
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://arxiv.org/abs/2609.37693",
@@ -63664,14 +63663,11 @@
     "summary": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision GEMMs. Given, for each modulus, a finite set of ways to compute products modulo it from low-precision GEMMs, we find the choice of moduli and ways with the fewest GEMMs, for any format, accumulator and inner dimension, and derive lower bounds on the GEMM count over the whole family. Applied to the formats of current GPUs, the method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range. Implemented on three Blackwell GPUs, the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 236,
-        "comments": 59
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://attentionshoppers.net/",
@@ -63696,14 +63692,11 @@
     "summary": "The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 508,
-        "comments": 153
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://adamgreenough.net/blog/wordpress-php-versions",
@@ -63731,14 +63724,11 @@
     "summary": "31% of WordPress sites run PHP past official support, and 22% more are on 8.2, which joins them on 31 December. What it means for security, speed and plugins.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 269,
-        "comments": 124
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://blog.jsbarretto.com/post/understanding",
@@ -63754,18 +63744,19 @@
         "seen_at": "2026-11-30T03:41:08Z"
       }
     ],
-    "state": "unscored",
-    "score": null,
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "The title is too generic to establish relevance to .NET, software\nengineering, or the reader's other stated interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 534,
-        "comments": 403
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now",
@@ -63792,13 +63783,10 @@
     "summary": "The article explains how power\nbuttons evolved from physical switches into software-controlled shutdown signals. It recounts a\nWindows shutdown prompt that stalled at 0% and argues that this added complexity produces an\nunsettling user experience.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-11-30T03:41:08Z",
-      "hn": {
-        "points": 239,
-        "comments": 148
-      },
+      "measured_at": "2026-12-01T03:41:35Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   }
 ]
