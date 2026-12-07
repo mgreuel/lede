@@ -12067,9 +12067,11 @@
     "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -12100,9 +12102,11 @@
     "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -12135,9 +12139,11 @@
     "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -12168,9 +12174,11 @@
     "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -12202,9 +12210,11 @@
     "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 4
+      }
     },
     "heat": 0
   },
@@ -12236,11 +12246,13 @@
     "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 30
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
@@ -12270,9 +12282,11 @@
     "summary": "Claude Code v2.1.336 adds enterprise-managed hooks, status\ninformation, connection options, identity-provider support, Remote Control improvements, plugin\ntooling, and Agent SDK settings. It also fixes numerous reliability, performance, Windows,\ncloud-session, MCP, worktree, permissions, and resume issues.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -12304,9 +12318,11 @@
     "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 5
+      }
     },
     "heat": 0
   },
@@ -12339,7 +12355,7 @@
     "summary": "Explore how the intelligent terminal brings richer agent status using an open standard in the sidebar for improved functionality.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12373,7 +12389,7 @@
     "summary": "Expose webpage actions to AI agents by using the WebMCP JavaScript API and HTML form attributes in Microsoft Edge.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12406,7 +12422,7 @@
     "summary": "How do you turn a collection of AI agents into a development team? Carl and Richard talk to Brady Gaster about Squad 2.0 and the challenge of coordinating speci",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12437,9 +12453,11 @@
     "summary": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents. - xbox/cli",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 3
+      }
     },
     "heat": 0
   },
@@ -12469,9 +12487,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -12503,11 +12523,13 @@
     "summary": "Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 20
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://metatoy.com/writing/fluentvalidation-rules-once-in-react",
@@ -12539,9 +12561,11 @@
     "summary": "Form validation written once in ASP.NET Core with FluentValidation, published in the OpenAPI document, and enforced unchanged in a React form. For cross-field rules like required-when and date ranges. A C# Advent 2026 post.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -12573,11 +12597,13 @@
     "summary": "Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 29
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://dev.to/jourdanlaik/how-to-add-license-keys-to-an-electron-app-4ckl",
@@ -12605,7 +12631,7 @@
     "summary": "If you sell an Electron app, licensing needs two things: a way to activate a key once, and a check on...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12639,7 +12665,7 @@
     "summary": "Learn how to generate GS1 QR Codes in Blazor using Syncfusion Barcode Generator. Encode product details, configure error correction, and validate input.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12674,9 +12700,11 @@
     "summary": "React state and browser-managed form values do not always have the same owner. That becomes...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -12707,7 +12735,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12741,7 +12769,7 @@
     "summary": "I’ve had Solid in the API Evangelist standards catalog since October, filed with the HTTP file-system standards as prior art. I updated it this week, and the...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12773,7 +12801,7 @@
     "summary": "Review Azure Policy findings, exemptions and remediation with a practical evidence checklist for MSP client conversations and approved service changes.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12806,7 +12834,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12838,9 +12866,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -12871,7 +12901,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12907,7 +12937,7 @@
     "summary": "The ICG.NetCore.Utilities.Email libraries can now capture email instead of sending it. Developers and AI coding agents can build, test, and verify email features without SendGrid, Resend, or SMTP credentials, keeping production protected.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -12939,9 +12969,11 @@
     "summary": "The\narticle uses dfx to minimize the Beale function with gradient descent and the Adam optimizer. It\nexplains tensors, broadcasting, convergence problems from learning-rate choices, and the tradeoffs\nof dfx's general Tensor API.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 9
+      }
     },
     "heat": 0
   },
@@ -12973,9 +13005,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13007,9 +13041,11 @@
     "summary": "Draw shapes, paths, gradients, and text in any script on images with Meziantou.Framework.Imaging and Meziantou.Framework.Fonts, and convert colors with ICC profiles.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -13042,9 +13078,11 @@
     "summary": "The article introduces AgentHooks, which lets\napplications inspect agent inputs, model calls, tool calls and outputs through interceptors. It\ndescribes verdicts such as allow, deny, escalate and transform, plus auditing and evaluate-only\nrollout, while clarifying that hooks are not a sandbox.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13076,7 +13114,7 @@
     "summary": "Workspace diff requests now return an error when Git cannot read a file’s patch, instead of returning an empty or partial diff. Patches that exceed size limits are still truncated. Fixed a race tha...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13108,7 +13146,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13142,11 +13180,13 @@
     "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 37
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://warp.dev/blog/next-hard-problems-software-engineering",
@@ -13179,7 +13219,7 @@
     "summary": "Zach Lloyd on the hard problems developers must solve in 2027 to trust coding agents: code review, verification, value metrics, security, and software factories.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13213,7 +13253,7 @@
     "summary": "Fine-tune a small local LLM on your own writing with LoRA: turn old posts into training pairs, train with MLX-LM, test on unseen topics, and run it in Ollama.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13247,9 +13287,11 @@
     "summary": "First attempt: wrong target My first pass tested the Foundry endpoint with curl and a small Python script. Both models answered fine. But none of that put...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -13282,9 +13324,11 @@
     "summary": "Today we're announcing the preview of Microsoft Visio Desktop MCP. It lets compatible AI clients, such as GitHub Copilot in Visual Studio Code, help create,...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13316,7 +13360,7 @@
     "summary": "Claude Code + Microsoft Foundry: a local helper, an Azure connection Imagine asking a coding assistant to explain an unfamiliar repository, trace a bug, or...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13347,9 +13391,11 @@
     "summary": "Starting December 1, you can now purchase Copilot without a Microsoft 365 subscription. It is the same Copilot — with models from leading labs like OpenAI...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -13381,7 +13427,7 @@
     "summary": "For full-stack developers, much of the RAG process maps to familiar tasks: maintaining data, enforcing access and presenting results people can verify.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13417,9 +13463,11 @@
     "summary": "An LLM wiki turns source material into linked Markdown pages that an agent can query without loading an entire corpus. Paul Iusztin builds the approach through three exercises, from local notes to multiple source types and interactive question capture. He explains the ingestion, indexing, and progressive disclosure workflow, along with its token and scaling costs. The article also identifies where a wiki is useful and where another approach fits better.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13444,9 +13492,11 @@
     "score": null,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -13479,7 +13529,7 @@
     "summary": "Tips for using the Power BI Modeling MCP server in VS Code with an AI assistant: setup, connecting to semantic models, running DAX queries and making changes safely.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13513,11 +13563,13 @@
     "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 11
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
@@ -13550,9 +13602,11 @@
     "summary": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13582,7 +13636,7 @@
     "summary": "Join a Health Samurai event to see clinFHIR’s AI features create FHIR bundles, model workflows, summarize resources, and answer questions.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13617,7 +13671,7 @@
     "summary": "The article presents Milo, an AI personal-trainer bot coordinated\n through scheduled emails, live chat, memory and workout logs. It explains the routines, limitations\n and a reusable prompt for building similar assistants in Grok, ChatGPT, Claude or Gemini.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13650,7 +13704,7 @@
     "summary": "TeamCity 2026.2.3 and 2026.1.7 are bug-fix updates for on-premises servers. They\n address security, performance, backup, cleanup, agent-pool, and patch-checking issues, with upgrade\n options and compatibility guidance.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13686,9 +13740,11 @@
     "summary": "TeamCity 2026.3 adds build integration for Codex and Claude\n Code, token tracking, and broader MCP access. It also improves Pipelines, distributed caching,\nsecurity patching, pull-request build chains, Maven 4 support, and build-result interfaces.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 1
+      }
     },
     "heat": 0
   },
@@ -13722,7 +13778,7 @@
     "summary": "Build an AI-first design system with an agent doing the legwork: inventory, tokens, components, voice, checks, and review, with a prompt for every step.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13754,7 +13810,7 @@
     "summary": "A practical look at what mattered when ProLogis expanded its reporting infrastructure and why Telerik Reporting remains integral to its product offering.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13787,7 +13843,7 @@
     "summary": "In a previous post I explained how the archify skill helps you to create interactive diagrams. A diagram shows how you think your syste...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13820,11 +13876,13 @@
     "summary": "Summary A critical security vulnerability has been identified in TeamCity On-Premises and assigned the Common Vulnerabilities and Exposures (CVE) identifier CVE-2026-136858. If exploited, this",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 17
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://redbase.app/articles/tsak-deploy-shape",
@@ -13854,7 +13912,7 @@
     "summary": "The microservices versus monolith debate, the stories of Amazon, Segment and Shopify, and how redb.Tsak changes the deployment shape with configuration instead of a rewrite.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13887,7 +13945,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -13919,9 +13977,11 @@
     "summary": "Check out the new features and capabilities now available in Stack Internal and Stack Internal Community. Try Stack Internal for free by visiting stackinternal.com.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13953,9 +14013,11 @@
     "summary": "Learn how to load a fact table incrementally with dbt in Microsoft Fabric, using is_incremental(), a unique key and the delete+insert strategy.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 0
+      }
     },
     "heat": 0
   },
@@ -13988,7 +14050,7 @@
     "summary": "2026-12-02 Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration. Automat...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14020,7 +14082,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14051,7 +14113,7 @@
     "summary": "What's Changed feat(doc-intel): expose models, features, query fields, and structured output by Chien Yuan Chang (@chienyuanchang) in #1913 Clarify hosted service requirements in README by Adam Fo...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14082,11 +14144,13 @@
     "summary": "My own little weekly productivity app. Contribute to sdras/badumching development by creating an account on GitHub.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 51
+      }
     },
-    "heat": 0
+    "heat": 2
   },
   {
     "url": "https://theverge.com/entertainment/1048520/spotify-wrapped-2026",
@@ -14114,11 +14178,13 @@
     "summary": "Spotify Wrapped 2026 adds nine\n features, including listening-history insights, artist trading cards, an Audio Twin match, and Time\n Machine. It also refreshes Listening Age, Wrapped Party, and Top Song Journey.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
-      "bluesky": null
+      "bluesky": {
+        "likes": 19
+      }
     },
-    "heat": 0
+    "heat": 1
   },
   {
     "url": "https://sqlservercentral.com/blogs/finally-i-can-read-numbers-in-ssms",
@@ -14146,7 +14212,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14178,7 +14244,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14208,7 +14274,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14238,7 +14304,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14269,7 +14335,7 @@
     "summary": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14299,7 +14365,7 @@
     "summary": "macOS 27.3 introduces a new flow for granting what was formerly known as Accessibility permission.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14328,7 +14394,7 @@
     "summary": "The article alleges that Redmond police\nsecretly deployed AXON FUSUS, connecting more than 115 cameras to an AI-powered real-time\nsurveillance center. It describes license-plate recognition, behavior monitoring, data retention,\ntransparency concerns, and potential privacy harms.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14361,7 +14427,7 @@
     "summary": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14390,7 +14456,7 @@
     "summary": "NixOS 26.11, codenamed “Zokor,” is now available with seven months of support. It\n updates thousands of packages, adds configuration modules and options, and includes newer GNOME,\nGCC, and LLVM releases.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14422,7 +14488,7 @@
     "summary": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14454,7 +14520,7 @@
     "summary": "We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14487,7 +14553,7 @@
     "summary": "Rex is now publicly available as a free terminal and multiplexer for macOS,\nwith servers for Linux, Windows, and FreeBSD. It supports persistent sessions, remote access,\ncross-device workflows, and APIs for driving commands and coding agents.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14519,7 +14585,7 @@
     "summary": "Laravel for COBOL is a satirical, AI-first web framework that\nrecreates Laravel concepts in COBOL. The README describes routing, models, middleware, deployment,\nbenchmarks, roadmap, and an intentionally exaggerated agent-driven development philosophy.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14551,7 +14617,7 @@
     "summary": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14583,7 +14649,7 @@
     "summary": "MiniMax introduces M4, a 2.74-trillion-parameter native multimodal\nmixture-of-experts model with a one-million-token context window. It claims competitive coding and\nagentic performance alongside efficient inference, with weights to be released soon.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14612,7 +14678,7 @@
     "summary": "Hi,We have a perpetual license for Adobe Acrobat 2000, purchased in January 2025. Since this morning, Adobe will no longer open; it is requesting a serial number, but even after entering the serial number retrieved from my Adobe account, the activation fails.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14642,7 +14708,7 @@
     "summary": "Consultants hired by the pesticide giant boasted of plans to \"own the conversation online,\" documents reveal",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14670,7 +14736,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14699,7 +14765,7 @@
     "summary": "Usually we only move internal signals between AI models. This time we trained a small adapter to map public brain recordings into Qwen, and it wrote back sentences a person only said in their head. It needs implanted electrodes and a willing speaker, so none of this works involuntarily.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14727,7 +14793,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14759,7 +14825,7 @@
     "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14789,7 +14855,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14819,7 +14885,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14850,7 +14916,7 @@
     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14884,7 +14950,7 @@
     "summary": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14916,7 +14982,7 @@
     "summary": "The NSA is urging faster post-quantum migration. What does its advisory tell us about the risk to elliptic curves and the time it takes to change deployed systems?",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14944,7 +15010,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -14975,7 +15041,7 @@
     "summary": "OpenSSH now defaults to hybrid post-quantum key exchange algorithms and warns\nwhen connections use weaker schemes. The article explains the quantum threat, upgrade paths,\nconfiguration options, and why signature algorithms are less urgent.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15006,7 +15072,7 @@
     "summary": "Implements the floating point algorithms described in https://research.swtch.com/fp. I recommend reading the above for an insight into the technical details of how it works. History of this implementation can be found at https://codeberg.org/tiehuis/zig-fp with some more in-depth measurements. I...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15035,7 +15101,7 @@
     "summary": "Amber Eye\nuses AlphaZero-style self-play to learn Slay the Spire and achieved a 90% win rate across 100\nIronclad A20H runs. The article examines its strategies, mistakes, evaluation, and training\nengineering.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15091,7 +15157,7 @@
     "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15146,7 +15212,7 @@
     "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15179,7 +15245,7 @@
     "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15213,7 +15279,7 @@
     "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15248,7 +15314,7 @@
     "summary": "Claude Code v2.1.337 adds plugin\ninstallation from Git addresses, richer mod UI, background skills, and new MCP server metadata. It\nalso fixes reliability, session recovery, terminal, authentication, editor integration, safety\nchecks, and performance issues across platforms.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15283,7 +15349,7 @@
     "summary": "OpenCode v2.4.5 improves MCP resilience, model\nselection, provider compatibility, Code Mode, automations, SDK session forms, and desktop and TUI\nworkflows. It also includes extensive fixes for authentication, permissions, streaming, sessions,\nworktrees, rendering, updates, and configuration errors.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15315,7 +15381,7 @@
     "summary": "When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they're probably one module.",
     "summary_source": "feed",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15351,7 +15417,7 @@
     "summary": "Share your team's templates, integration feeds, and agent skills through a Git-backed configuration source in Aspire 17. Build a paved path that developers can discover, review, and adopt.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15384,7 +15450,7 @@
     "summary": "Uno Platform 7.0 unifies rendering and introduces extensive performance\nimprovements across property handling, layout, text, rendering, startup, WebAssembly, package size,\nand WebGPU. The author explains implementation changes, benchmarking methodology, measurements,\nlimitations, and links to a reproducible harness.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15416,7 +15482,7 @@
     "summary": "Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15448,7 +15514,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15479,7 +15545,7 @@
     "summary": "At Microsoft Ignite 2026, over 300 MVPs and RDs were in San Francisco, and they didn't just attend, they helped shape the experience. MVPs joined the global...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15514,7 +15580,7 @@
     "summary": "Traditional golden datasets with reference answers can only capture limited agent outputs. For improvement, we need human-driven learning loops of evaluations with task-based criteria and reusable rubrics, refined by domain experts.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15548,7 +15614,7 @@
     "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15580,7 +15646,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15612,7 +15678,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15647,7 +15713,7 @@
     "summary": "Connect ChatGPT, Claude, or another compatible AI tool to your WordPress.com site. MCP access is now included on every plan, including free.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15680,7 +15746,7 @@
     "summary": "The\narticle presents an experimental FHIR implementation guide for labeling sensitive elements within\nresources, rather than restricting entire records. It explains how labels, Consent rules, and\naccess-control enforcement combine to produce denied, redacted, or fully authorized views.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15714,7 +15780,7 @@
     "summary": "The article explains why Node.js and TypeScript suit REST APIs, covering JSON\n serialization, database access, asynchronous concurrency, error handling, static typing,\nvalidation, and shared contracts. It also compares Node.js frameworks and discusses performance,\ndeployment, and when the ecosystem is a good fit.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15746,7 +15812,7 @@
     "summary": "Learn how to flush DNS cache on Windows, Mac and Linux, what to try on your phone and how to tell why a website still shows the old page.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15780,7 +15846,7 @@
     "summary": "Explore Rspack, webpack, and Vite through practical examples, build architecture, code splitting, Module Federation, and migration strategies.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15812,7 +15878,7 @@
     "summary": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15844,7 +15910,7 @@
     "summary": "Get basic SEO right, use Google Search Console to see which searches find your pages and why some aren't indexed, then give your AI agent read-only access.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15877,7 +15943,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15911,7 +15977,7 @@
     "summary": "Rotate, skew, and straighten images, apply convolution matrices, blur, sharpen, detect edges, change colors, clean up scans, and write your own filters in .NET with Meziantou.Framework.Imaging.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15941,7 +16007,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -15976,7 +16042,7 @@
     "summary": "The\narticle introduces Qwen4-35B-A3B, a multimodal mixture-of-experts model with a 1M-token context\nwindow and sparse attention. It explains the architecture and provides examples for running text,\nimage, video, and tool-calling workloads through Transformers, llama.cpp, MLX, vLLM, and SGLang.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16010,7 +16076,7 @@
     "summary": "A prompt change can fix the response that prompted it and still make the agent less reliable somewhere else. Testing both versions against the same inputs...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16041,7 +16107,7 @@
     "summary": "We explored the future of AI in \"AI Outlook With JetBrains\", our forecasting challenge on Metaculus",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16074,7 +16140,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16101,7 +16167,7 @@
     "score": null,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16136,7 +16202,7 @@
     "summary": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16169,7 +16235,7 @@
     "summary": "There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier. For…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16202,7 +16268,7 @@
     "summary": "Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin. - stitionai/devika",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16238,7 +16304,7 @@
     "summary": "The article uses Genkit to inspect a family travel agent’s traces\n and distinguish observability from evaluation. It demonstrates deterministic structural checks and\nLLM-as-a-judge criteria for assessing whether generated plans meet requirements.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16270,7 +16336,7 @@
     "summary": "Ken Archer, philosopher and Microsoft Responsible AI product leader, on why AI extends human intelligence and why responsibility stays with its builders.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16303,7 +16369,7 @@
     "summary": "Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links. Grokking, where an AI neural network trained well past memorization compresses data into a simple pattern that can analyze data not seen before, may mirror how the hippocampus distills knowledge for the basal ganglia’s intuition.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16335,7 +16401,7 @@
     "summary": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16367,7 +16433,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16400,7 +16466,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16432,7 +16498,7 @@
     "summary": "In the Video The models are good enough. What keeps AI from paying off in a large company is the system around them: teams, technology, data and",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16464,7 +16530,7 @@
     "summary": "The financial services industry offers a window into how to embed responsible AI practices deeply enough to keep pace with growing scale and complexity.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16499,7 +16565,7 @@
     "summary": "Junie Local just squeezed a 500K-token context window onto a single 16GB GPU. No quality or performance loss — just a clever two-tier trick for offloading the KV cache to RAM. Here's how they pulled it off, and how to try it today.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16533,7 +16599,7 @@
     "summary": "Learn how AI agents use skills, tools, and plugins, and how the Postman plugin and Astropods help you build, test, and deploy agents in production.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16568,7 +16634,7 @@
     "summary": "The article documents CodeMod, a skills-only Codex plugin for planning and\nexecuting phased technology migrations. It explains supported record providers, installation, setup,\n approvals, Git workflows, verification, continuation, and upgrading from the previous SQLite-backed\n application.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16600,7 +16666,7 @@
     "summary": "Will AI replace your job? The honest answer for data professionals, what to learn first, and what an interviewer is listening for. Part ten of ten.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16636,7 +16702,7 @@
     "summary": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16669,7 +16735,7 @@
     "summary": "Get your documents ready for gen AI. Contribute to docling-project/docling development by creating an account on GitHub.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16703,7 +16769,7 @@
     "summary": "What this week's cryptography news means, what Cognition is doing to move to post-quantum cryptography, and what we recommend for enterprises and individuals.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16738,7 +16804,7 @@
     "summary": "Fixed an intermittent Windows issue where a headless SDK host could announce its endpoint but omit the startup message and selected workspace from its main process log. Plugin and MCP discovery war...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16772,7 +16838,7 @@
     "summary": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier model...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16804,7 +16870,7 @@
     "summary": "Microsoft released MAI-Transcribe-2.5, a speech recognition model that supports 65 languages, including Japanese. It improves transcription accuracy and speed as well as the ability to identify who is speaking.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16838,7 +16904,7 @@
     "summary": "OpenClaw v2026.12.2 108 commits · 65 pull requests · 38 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release no...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16874,7 +16940,7 @@
     "summary": "Coding agents benefit from decades of tools that developers built to record, test, and deploy their work. Sar Haidar traces that history and contrasts it with fields whose work is less readily captured in digital systems. He argues that AI-generated workflows can miss local and tacit knowledge, and that some human interactions should remain central to the work. The people who use a process need authority to define and change it.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16909,7 +16975,7 @@
     "summary": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI. - morganlinton/Beautifu...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16943,7 +17009,7 @@
     "summary": "Anti-reverse engineering protects your application's logic, IP, and security mechanisms from decompilation and analysis. Learn the core techniques and how to layer them.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -16982,7 +17048,7 @@
     "summary": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about the decisions around how the OS deals with concurrency. Long the bane of our existence, concurrency bugs are hard to find, hard to analyze, and very easy to make. Over the past 50+ years, we’ve invented many schemes to completely avoid this class of bugs, and many of them revolve around eliminating shared state. One such model is the actor model, which originated in a 1973 paper by Carl Hewitt, Peter Bishop, and Richard Steiger. The unit of concurrency here is (unsurprisingly) an “actor”. Each actor operates independently, has its own mailbox, and can send messages to other actors, but cannot share data any other way. The actor model is often associated with Erlang, although the Erlang designers weren’t explicitly drawing on this paper as a reference. But it did show that large scale systems could work in an actor style of concurrency.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17016,7 +17082,7 @@
     "summary": "Mozilla’s cryptography engineering team has been focused on preparing for cryptanalytic advances and for the post-quantum transition. Based on recent n",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17051,7 +17117,7 @@
     "summary": "The article argues that software success depends more on\nunderstanding people, business needs, tradeoffs, and adoption than on writing code or choosing\ntechnology. AI can accelerate implementation, but teams remain responsible for clarifying problems,\naligning stakeholders, and measuring whether the delivered solution helps.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17085,7 +17151,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17120,7 +17186,7 @@
     "summary": "SQL Server insights from Erik Darling — performance tuning, indexing, and query optimization. Free scripts, plus training courses and consulting.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17153,7 +17219,7 @@
     "summary": "🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data. - microsoft/data-formulator",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17188,7 +17254,7 @@
     "summary": "2026-12-03 Add the repeatable --extension-preload flag to load trusted Node.js modules before extensions start in local CLI sessions. Use --blind with --model to hide the selected model in the ter...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17222,7 +17288,7 @@
     "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ - HKUDS/CLI-Anything",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17253,7 +17319,7 @@
     "summary": "A terminal that makes every machine feel local, built by the makers of Ghostty. Free, on Mac, iPhone and iPad, and Windows.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17286,7 +17352,7 @@
     "summary": "FluentCleaner 26.12.04 · Now in the Store, now with all of Disk Cleanup Was meant to be a quick one after the big one. Well. FluentCleaner is in the Microsoft Store now, and the first week there...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17322,7 +17388,7 @@
     "summary": "Bring autonomous Gemini AI agents to your Eclipse IDE with Google Antigravity. Streamline enterprise workflows with intelligent orchestration and native integration.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17356,7 +17422,7 @@
     "summary": "The open-source network analyzer Wireshark 5.0.0 is now available. It can associate captured packets with local processes on Windows, Linux, and macOS, making it easier to identify which programs are involved in network activity.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17388,7 +17454,7 @@
     "summary": "Ford plans to\nexpand its hands-free Fathom driver-assistance system across more vehicles, including lower-cost\nelectric models. The second-generation system is 30 percent cheaper, uses less power, and can be\nair-cooled instead of requiring a liquid-cooling loop.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17419,7 +17485,7 @@
     "summary": "Fully electric cars outsold petrol cars in the EU over a rolling 12-month period for the first time, with 2.63 million registrations compared to 2.51 million petrol vehicles in the year to October 2026, according to energy think tank Ember. \"That gave fully electric models 23% of the new car market ...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17453,7 +17519,7 @@
     "summary": "Learn how to add structured logging to a Rust app with tracing: log levels, key-value fields, spans, RUST_LOG filtering and JSON output.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17485,7 +17551,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17518,14 +17584,11 @@
     "summary": "An OpenAI Dot autonomously searched for an improved\nconstant-weight code after monitoring a research topic. The author reconstructed and verified its\nresult, while noting uncertainty about which earlier prompts enabled the initiative.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 797,
-        "comments": 412
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
@@ -17543,24 +17606,21 @@
       }
     ],
     "state": "scored",
-    "score": 8,
+    "score": 6,
     "tags": [
       "Security"
     ],
     "reason": "Post-quantum cryptography and a possible ECC compromise\ncould affect security assumptions in systems this .NET developer builds and operates.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 506,
-        "comments": 228
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -17591,14 +17651,11 @@
     "summary": "A security researcher reports that Claude\nremains vulnerable to previously disclosed jailbreak exploits despite Anthropic marking them\nresolved. The article connects these weaknesses to unauthorized agent access and argues that\nfailures in communication between AI systems could cascade dangerously at enterprise scale.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 404,
-        "comments": 238
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum",
@@ -17624,7 +17681,7 @@
     "summary": "Bibliophiles cheered when an LA organization bought the occult collection from a resident facing eviction. A highway crash has thwarted those plans.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17653,7 +17710,7 @@
     "summary": "A quiz in the form of an illuminated manuscript. Test your theological and Christological firmness, if you dare!",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17682,7 +17739,7 @@
     "summary": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly. - weavon/weavon",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17714,7 +17771,7 @@
     "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩ https://words.filippo.io/nsa-advisory/ ↩ https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ https://cirg.org/statements/1/ ↩ https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17742,7 +17799,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17792,7 +17849,7 @@
     "summary": "The richest 0.01% of Americans, now about 26,000 people, now hold their largest share of wealth in American history. My @morningjoe-msnow.bsky.social Chart",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17822,7 +17879,7 @@
     "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17852,7 +17909,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17881,7 +17938,7 @@
     "summary": "Productivity rose for fifty years. Hours barely moved. Where did the money go? A data story, 1870–2026.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17911,7 +17968,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17941,7 +17998,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -17972,7 +18029,7 @@
     "summary": "The author recounts how eMudhra issued certificates using trivially small ECDSA\n private keys, and how the vulnerability was eventually found. He describes missed detection\nopportunities, related RSA weaknesses, and improvements to the badkeys project.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18002,7 +18059,7 @@
     "summary": "Intellectual work was mostly a way to avoid embarrassment. With AI changing the value of brainpower, that's starting to look like a bad trade.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18036,7 +18093,7 @@
     "summary": "The article argues that\ngenerative AI creates intellectual and cognitive debt by producing fluent work without requiring\nequivalent understanding. It surveys research on writing, education, and programming, warning that\napparent efficiency can conceal weaker learning, recall, ownership, and problem-domain mastery.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18070,7 +18127,7 @@
     "summary": "The essay\nargues that mature open-source components and AI-assisted coding are making software replication\ncheap. It says open-source projects will win through transparency, distribution, community\ngovernance, reliability, and long-term stewardship rather than code scarcity.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18102,7 +18159,7 @@
     "summary": "Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace t…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18132,7 +18189,7 @@
     "summary": "OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18167,7 +18224,7 @@
     "summary": "A product design\nengineer describes building and launching an engineering calculator with AI agents in five months.\nHe argues agents remove routine plumbing while intensifying architecture, planning, verification,\nand product decisions, and explains how model improvements made much of his original scaffolding\nobsolete.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18196,7 +18253,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18221,7 +18278,7 @@
     "score": null,
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18251,7 +18308,7 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": null,
       "bluesky": null
     },
@@ -18280,14 +18337,14 @@
     "summary": "A living directory of RSS readers, feed generators, monitoring tools, directories, and standards.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 270,
-        "comments": 92
+        "points": 350,
+        "comments": 125
       },
       "bluesky": null
     },
-    "heat": 2
+    "heat": 3
   },
   {
     "url": "https://openbridge.no/",
@@ -18312,14 +18369,14 @@
     "summary": "OpenBridge offers an open-source, modular design system for safe, scalable maritime and industrial interfaces, built through research and community collaboration.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 220,
-        "comments": 38
+        "points": 509,
+        "comments": 119
       },
       "bluesky": null
     },
-    "heat": 2
+    "heat": 3
   },
   {
     "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -18346,10 +18403,10 @@
     "summary": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 317,
-        "comments": 214
+        "points": 401,
+        "comments": 285
       },
       "bluesky": null
     },
@@ -18371,24 +18428,24 @@
       }
     ],
     "state": "scored",
-    "score": 7,
+    "score": 9,
     "tags": [
       "Security"
     ],
     "reason": "It examines credible signals that AI may weaken widely\ndeployed elliptic-curve cryptography, with major implications for software and infrastructure\nsecurity.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": false,
+    "lift": true,
     "summary": "The article reviews reports suggesting P-256 and possibly other curves may\nhave become significantly weaker due to undisclosed AI-assisted cryptanalytic advances. It discusses\n uncertainty, likely migration paths to post-quantum cryptography, industry responses, and the risks\n of secrecy around the discovery.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 243,
-        "comments": 129
+        "points": 403,
+        "comments": 224
       },
       "bluesky": null
     },
-    "heat": 2
+    "heat": 3
   },
   {
     "url": "https://anthropic.com/news/joint-statement-cryptography",
@@ -18418,10 +18475,10 @@
     "summary": "Anthropic and OpenAI say their unreleased models independently\nfound weaknesses in existing internet cryptography, unrelated to NIST’s post-quantum standards. They\n reported the findings privately, restricted access, strengthened safeguards, and are accelerating\nmigration to post-quantum systems by 2027.",
     "summary_source": "extracted",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 960,
-        "comments": 688
+        "points": 1223,
+        "comments": 817
       },
       "bluesky": null
     },
@@ -18453,10 +18510,10 @@
     "summary": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 345,
-        "comments": 121
+        "points": 482,
+        "comments": 161
       },
       "bluesky": null
     },
@@ -18487,14 +18544,11 @@
     "summary": "Generate cryptographically random passwords locally with Web Crypto. Pick 8 to 48 characters and watch cats take over your keyboard on desktop or mobile.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 240,
-        "comments": 74
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://github.com/eslint/eslint/discussions/21626",
@@ -18521,14 +18575,11 @@
     "summary": "I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought ...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 245,
-        "comments": 221
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
@@ -18545,23 +18596,20 @@
       }
     ],
     "state": "scored",
-    "score": 6,
+    "score": 4,
     "tags": [
       "Security"
     ],
     "reason": "A change to OpenSSH key-generation defaults may affect\nauthentication security and operational compatibility, though its relevance to .NET development is\nindirect.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 574,
-        "comments": 292
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
@@ -18588,14 +18636,11 @@
     "summary": "I bought a Telstra 5G Modem 2 on Bazoš. It arrived logged in to a stranger's Tailscale network as an exit node with access to my LAN, renamed with my surname the day I first asked about it. And that wasn't the only thing wrong with its firmware.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 225,
-        "comments": 112
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://tornikeo.com/your-attention-costs-100k",
@@ -18621,14 +18666,11 @@
     "summary": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 1077,
-        "comments": 455
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
@@ -18652,14 +18694,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 649,
-        "comments": 382
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
@@ -18687,14 +18726,11 @@
     "summary": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 815,
-        "comments": 435
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://microsoft.github.io/FreeHand",
@@ -18711,7 +18747,7 @@
       }
     ],
     "state": "scored",
-    "score": 9,
+    "score": 7,
     "tags": [
       "Coding agents",
       "Context engineering",
@@ -18719,18 +18755,15 @@
     ],
     "reason": "It examines agent harness\n design, memory, and efficiency, offering practical ideas for developers using coding agents with\nfrontier models.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "A shell, its own memory, and a meter. Better, cheaper, and faster on frontier models: the Bitter Lesson comes to agent harnesses.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 396,
-        "comments": 186
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://bspicesim.com/",
@@ -18755,14 +18788,11 @@
     "summary": "Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 244,
-        "comments": 98
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f",
@@ -18788,14 +18818,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 206,
-        "comments": 78
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
@@ -18819,14 +18846,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 253,
-        "comments": 157
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://andonlabs.com/evals/mmm-bench",
@@ -18843,24 +18867,21 @@
       }
     ],
     "state": "scored",
-    "score": 5,
+    "score": 3,
     "tags": [
       "Evals"
     ],
     "reason": "It may interest readers tracking real-world AI evaluation, but\n its focus is entrepreneurial profit rather than coding agents or .NET development.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 269,
-        "comments": 186
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
@@ -18877,24 +18898,21 @@
       }
     ],
     "state": "scored",
-    "score": 7,
+    "score": 5,
     "tags": [
       "Security"
     ],
     "reason": "Practical guidance for upgrading SSH and PGP keys helps\nprotect developer access and code-signing workflows against evolving cryptographic risks.",
     "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
-    "lift": true,
+    "lift": false,
     "summary": "Note that there are two current concerns with cryptography that are relevant right now (Dec 4th, 2026): Post-Quantum Cryptography (PQC) 256-bit Elliptic Curves (EC) such as P-256, ED25519, and Cu...",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 347,
-        "comments": 120
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
@@ -18918,14 +18936,11 @@
     "lift": false,
     "summary_source": "title-only",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 214,
-        "comments": 186
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 3
+    "heat": 0
   },
   {
     "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
@@ -18951,14 +18966,11 @@
     "summary": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
-      "hn": {
-        "points": 241,
-        "comments": 52
-      },
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
       "bluesky": null
     },
-    "heat": 2
+    "heat": 0
   },
   {
     "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation",
@@ -18984,13 +18996,820 @@
     "summary": "MZLA Technologies Corporation is now Thunderbird Technologies Corporation. Here's what that means, why it matters, and where we're headed next.",
     "summary_source": "og",
     "popularity": {
-      "measured_at": "2026-12-06T03:41:24Z",
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=09213cdc-9f30-4e82-aa6f-9b6e8d82dab3&redirect_uri=https%3A%2F%2Ftechcommunity.microsoft.com%2Ft5%2Fs%2Fauth%2Foauth2callback%2Fproviderid%2Fdefault&referer=https%3A%2F%2Ftechcommunity.microsoft.com%2Fblog%2F-%2Fintroducing-gpt-image-2-6-flare-and-sunburst-in-microsoft%2F4573002&response_type=code&scope=User.Read+openid+email+profile+offline_access&state=1mkKmqs6BZuqtR78bCiHvTMwCr08TQKhOO4TT_1FF7mTs9aiZ3NTCck27Wc3VDj2v6Cf7ZvDbb7r3QwkhrAVoKtCXxzRzRoBWhWrip9k6r-U8pV6Vvlr3x5x3kIwy2vrxvJLtQz55W5ro1lz_DMbVNN4_OaWLuq0GaTJw3PgCHDCjLWrOldVfboYN8AWZLQT0qID3M4SM4zu_cNKbhQugGQopbznsx-3mXEJ3Nh_uxg",
+    "title": "Introducing GPT-image-2.6 Flare and Sunburst in Microsoft Foundry",
+    "source": "Alvin Ashcraft's Morning Dew",
+    "publisher": "login.microsoftonline.com",
+    "publisher_source": "host",
+    "author": "Alexander Hughes",
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://www.alvinashcraft.com/feed.xml",
+        "seen_at": "2026-12-07T03:41:11Z",
+        "via_item": "https://alvinashcraft.com/2026/11/19/dew-drop-november-19-2026-4796/",
+        "section": "AI"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      "LLMs",
+      "Releases"
+    ],
+    "reason": "A new GPT image-model release may matter to AI-tool\nusers, but the title alone offers little detail and Microsoft Foundry is not the reader’s focus.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": null,
+      "bluesky": null
+    },
+    "heat": 0
+  },
+  {
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "source": "Hacker News",
+    "publisher": "twitter.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 5,
+    "tags": [
+      "Claude"
+    ],
+    "reason": "It may reveal a costly workflow change in a tool the reader\nuses, but the title alone provides too little evidence to grade higher.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
       "hn": {
-        "points": 241,
-        "comments": 174
+        "points": 205,
+        "comments": 50
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+    "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+    "source": "Hacker News",
+    "publisher": "nytimes.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": "2026-12-06T00:00:00Z",
+    "published_source": "slug",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This concerns environmental regulation and industrial pollution,\noutside the reader's .NET, software engineering, and coding-tools interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 220,
+        "comments": 131
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "source": "Hacker News",
+    "publisher": "The New Republic",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-03T19:12:32Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This report concerns alleged political interference in Nvidia\nsmuggling investigations, not .NET, software engineering, or the reader's tools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 513,
+        "comments": 304
       },
       "bluesky": null
     },
     "heat": 3
+  },
+  {
+    "url": "https://ecdlp.live/",
+    "title": "How fast can you break an elliptic curve?",
+    "source": "Hacker News",
+    "publisher": "ecdlp.live",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [
+      "Security"
+    ],
+    "reason": "It offers relevant cryptography and security insight, but\nthe specialized elliptic-curve focus is peripheral to everyday .NET development.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "A daily speedrun and live canary tracking how fast prime and pairing-friendly elliptic curves can actually be broken, from 36-bit browser solvers to TLS, Bitcoin, Ethereum, and BLS12-381.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 238,
+        "comments": 69
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://dogatekin.com/blog/zurich-cryptogram",
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "source": "Hacker News",
+    "publisher": "Doga Tekin",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [],
+    "reason": "An entertaining cryptogram-solving walkthrough, but it has no\nmeaningful connection to .NET development, software engineering, or the reader's professional\ninterests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "The author transcribes symbols from a Zürich law firm's window and\ninvestigates them as a substitution cipher. Using simulated annealing and quadgram statistics for\nGerman and Latin, they decode the inscription as Latin text revealing the artwork's origin.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 453,
+        "comments": 76
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "source": "Hacker News",
+    "publisher": "hy.tencent.ai",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 3,
+    "tags": [],
+    "reason": "It concerns mathematical research assistants rather than production\n.NET, software engineering, or practical coding-agent use.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 820,
+        "comments": 297
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "source": "Hacker News",
+    "publisher": "twitter.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is AI-industry business reporting about advertising revenue,\noutside the reader’s stated interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 340,
+        "comments": 194
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://blog.everstrike.io/mt-gox-repayment-timeline",
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "source": "Hacker News",
+    "publisher": "Everstrike",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-11-20T09:55:36Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This is cryptocurrency-related creditor news, which is explicitly\noutside the reader's interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "About three quarters of the estate's bitcoin was paid out within a year of the first repayments. The rest has barely moved since.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 280,
+        "comments": 187
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "title": "LLM UI smells and how to avoid them",
+    "source": "Hacker News",
+    "publisher": "Gist",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 9,
+    "tags": [
+      "Coding agents",
+      "Context engineering",
+      "LLMs"
+    ],
+    "reason": "It gives practical\nheuristics for spotting and preventing generic, instruction-leaking output from AI coding\ntools.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "The article catalogs common visual and textual flaws in LLM-generated interfaces,\n including decorative clutter, fake status indicators, generic palettes, nested cards, and marketing\n copy. It explains why models produce these patterns and proposes restrained, user-focused design\nrules for avoiding them.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 807,
+        "comments": 289
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://potluria.com/blog/local-models-are-good-enough-now",
+    "title": "Local models are good enough now",
+    "source": "Hacker News",
+    "publisher": "potluria.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "LLMs"
+    ],
+    "reason": "Local model capability is relevant to practical AI-tool use,\nbut the title alone gives too little evidence about its depth or specific implications.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 540,
+        "comments": 428
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "source": "Hacker News",
+    "publisher": "tl;dr daily news",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-05T17:58:08Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 4,
+    "tags": [],
+    "reason": "A processor-specific flaw may affect infrastructure, but it is\noutside the reader's main .NET and software-engineering interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Intel has officially documented a Hyper-Threading flaw affecting multiple generations of Core processors, including Alder Lake, Raptor Lake, and Meteor Lake…",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 310,
+        "comments": 146
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://00f.net/2026/12/04/minisign2",
+    "title": "Minisign 2 Is Here",
+    "source": "Hacker News",
+    "publisher": "Frank DENIS random thoughts.",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-03T23:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Security",
+      "Releases"
+    ],
+    "reason": "It explains a practical post-quantum signing\nupgrade relevant to protecting software releases and supply chains.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Minisign 2 adds\nstandardized SLH-DSA post-quantum signatures while retaining Minisign's compact format and familiar\ninterface. The author explains why SLH-DSA was chosen despite performance trade-offs and describes\nimplementation and compatibility considerations.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 206,
+        "comments": 22
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "source": "Hacker News",
+    "publisher": "GitHub",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "Security",
+      "Releases"
+    ],
+    "reason": "Composite post-quantum signatures matter for SSH\n security and future infrastructure interoperability, though the brief report provides little\nimplementation detail.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "signatures based on draft-ietf-sshm-composite-sigs-01 as &quot;ssh-mldsa87-p384&quot; with the corresponding &quot;ssh-mldsa87-p384-cert&quot; certificate type Not yet enabled by default. ok mark...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 412,
+        "comments": 159
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "source": "Hacker News",
+    "publisher": "Microsoft AI",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-03T17:02:08Z",
+    "published_source": "jsonld",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "LLMs",
+      "Releases"
+    ],
+    "reason": "A substantially faster, more accurate multilingual\ntranscription model may be useful in AI-assisted development and production audio\nworkflows.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "MAI Transcribe 2.5 improves transcription accuracy, speaker diarization,\nkeyword biasing, language coverage, timestamps, and processing speed. It supports 65 languages,\ntranscribes an hour of audio in under six seconds, and is available through several developer\nplatforms.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 411,
+        "comments": 126
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "source": "Hacker News",
+    "publisher": "ESA",
+    "publisher_source": "page",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "This astronomy mission update is unrelated to .NET development,\nsoftware engineering, or the AI coding tools this reader uses.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 336,
+        "comments": 123
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://viva.pressbooks.pub/openmusictheory",
+    "title": "Open Music Theory",
+    "source": "Hacker News",
+    "publisher": "viva.pressbooks.pub",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [],
+    "reason": "It concerns music theory, which falls outside this reader's\ntechnology and software-development interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 248,
+        "comments": 89
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "title": "The bitter lesson for agent memory",
+    "source": "Hacker News",
+    "publisher": "Hatchery",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-02T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 8,
+    "tags": [
+      "Coding agents",
+      "Context engineering",
+      "Evals",
+      "LLMs"
+    ],
+    "reason": "It suggests a\npotentially important approach to agent memory, but the brief evidence gives little practical detail\n for assessing its usefulness.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 584,
+        "comments": 180
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "source": "Hacker News",
+    "publisher": "oleksgorpynich.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 7,
+    "tags": [
+      "Claude",
+      "Coding agents",
+      "Context engineering",
+      "LLMs"
+    ],
+    "reason": "It offers a\nconcrete look at Claude operating through a safety-aware tool harness, including latency, prompting,\n model limits, and deployment tradeoffs.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "The author connects Claude to a Ryze Tello\ndrone so it can search a room for a picture using camera input and tool calls. The article explains\nthe UDP control setup, depth-based collision guard, logging, latency bottlenecks, and possible paths\n toward faster or edge-based inference.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 318,
+        "comments": 119
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "source": "Hacker News",
+    "publisher": "latinamericanpost.com",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 1,
+    "tags": [],
+    "reason": "It concerns YouTube and AI-generated medical misinformation, but not\nthe .NET, engineering, or coding-agent subjects this reader follows.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary_source": "title-only",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 201,
+        "comments": 92
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://johndcook.com/blog/2026/12/05/dlp-attack",
+    "title": "Cryptography rumors are getting more specific",
+    "source": "Hacker News",
+    "publisher": "John D. Cook | Applied Mathematics Consulting",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-05T13:55:09Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Security"
+    ],
+    "reason": "Cryptography failures could affect the security assumptions\n of production systems, but this rumor-based snippet provides too little evidence or actionable\ntechnical detail.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": true,
+    "summary": "Rumors of cryptographic attacks have gone from vague to specific over the last few days. If the rumors are true, how strong is 256-bit elliptic curve cryptography?",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 268,
+        "comments": 159
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://blog.ovalerio.net/archives/3359",
+    "title": "The need for at least a third mobile OS option",
+    "source": "Hacker News",
+    "publisher": "blog.ovalerio.net",
+    "publisher_source": "host",
+    "author": null,
+    "published": null,
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "judged",
+    "score": 0,
+    "tags": [
+      "Mobile"
+    ],
+    "reason": "It concerns alternative mobile operating systems, explicitly\noutside this reader's interests.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The author argues that users need a viable third mobile\n operating system beyond Android and iOS. They discuss digital sovereignty and propose supporting\nSailfishOS, Nura, or Ubuntu Touch as open alternatives.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 450,
+        "comments": 430
+      },
+      "bluesky": null
+    },
+    "heat": 3
+  },
+  {
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "source": "Hacker News",
+    "publisher": "robin’s page",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-05T00:00:00Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 6,
+    "tags": [
+      "Security",
+      "Identity and auth"
+    ],
+    "reason": "It exposes still-active weak DKIM keys\nthat let attackers forge trusted email, offering a concrete lesson in cryptographic key hygiene and\noperational security.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "The article explains how Debian's flawed OpenSSL randomness made\nmany 2007-era keys predictable. It finds 96 top-million domains still using compromised DKIM keys,\nalongside leaked, undersized, and malformed keys.",
+    "summary_source": "extracted",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 240,
+        "comments": 38
+      },
+      "bluesky": null
+    },
+    "heat": 2
+  },
+  {
+    "url": "https://eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+    "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+    "source": "Hacker News",
+    "publisher": "Electronic Frontier Foundation",
+    "publisher_source": "page",
+    "author": null,
+    "published": "2026-12-05T00:04:57Z",
+    "published_source": "og",
+    "arrivals": [
+      {
+        "feed_id": "https://news.ycombinator.com/",
+        "seen_at": "2026-12-07T03:41:11Z"
+      }
+    ],
+    "state": "scored",
+    "score": 2,
+    "tags": [
+      "Security"
+    ],
+    "reason": "It concerns encryption and privacy policy, but offers\nlittle practical relevance to .NET development or the reader’s daily engineering work.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
+    "summary": "Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of the...",
+    "summary_source": "og",
+    "popularity": {
+      "measured_at": "2026-12-07T03:41:11Z",
+      "hn": {
+        "points": 218,
+        "comments": 55
+      },
+      "bluesky": null
+    },
+    "heat": 2
   }
 ]
