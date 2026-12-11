@@ -27493,8 +27493,14 @@
         "section": "AI"
       }
     ],
-    "state": "unscored",
-    "score": null,
+    "state": "scored",
+    "score": 3,
+    "tags": [
+      ".NET runtime"
+    ],
+    "reason": "Uno Platform is a .NET development platform, but the\ntitle alone gives too little evidence about the skills and plugins' practical value.",
+    "profile_version": "e04fd8aa1d3e7262fc4189865eeb8e46ce31b54daadc64693339687b186934a6",
+    "lift": false,
     "summary_source": "extracted",
     "popularity": {
       "measured_at": "2026-11-15T03:41:22Z",
